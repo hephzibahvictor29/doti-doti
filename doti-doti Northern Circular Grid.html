@@ -1,0 +1,3552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>doti-doti — Northern Nigeria Circular Recovery, Eco-Manufacturing &amp; 2026 EPR Grid</title>
+<meta name="description" content="doti-doti is Northern Nigeria's multi-functional circular recovery network: live Naira scrap pricing, drainage protection, recycled eco-pavers &amp; grates, B2B polymer feedstock, micro-hub franchising, and 2026 EPR compliance." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-canvas: #FFFFFF;
+    --bg-alabaster: #F8FAF6;
+    --bg-earth-tint: #F4EFEA;
+    --lemon: #A3E635;
+    --lemon-vivid: #BEF264;
+    --lemon-deep: #65A30D;
+    --lemon-dark: #3F6212;
+    --earth: #231912;
+    --earth-mid: #4A3728;
+    --earth-soft: #786252;
+    --text-main: #18181B;
+    --text-muted: #52525B;
+    --border-subtle: rgba(35, 25, 18, 0.10);
+    --border-strong: rgba(35, 25, 18, 0.22);
+    --shadow-sm: 0 2px 10px rgba(35, 25, 18, 0.04);
+    --shadow-md: 0 12px 32px rgba(35, 25, 18, 0.08);
+    --shadow-lg: 0 24px 54px rgba(35, 25, 18, 0.14);
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-xl: 32px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text-main);
+    background: var(--bg-canvas);
+  }
+
+  body {
+    background: var(--bg-canvas);
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+
+  .serif {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  .mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* Navigation */
+  header.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .nav-inner {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0.65rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+  }
+
+  .brand-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: var(--earth);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .brand-mark {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    background: var(--earth);
+    display: grid;
+    place-items: center;
+    box-shadow: inset 0 0 0 1.5px rgba(163, 230, 53, 0.5);
+    transition: transform 0.25s ease;
+  }
+
+  .brand-logo:hover .brand-mark {
+    transform: rotate(-6deg) scale(1.04);
+  }
+
+  .brand-wordmark {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
+
+  .brand-wordmark strong {
+    font-size: 1.28rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: var(--earth);
+  }
+
+  .brand-wordmark span {
+    font-size: 0.62rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+    color: var(--lemon-deep);
+    margin-top: 2px;
+  }
+
+  nav.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 0.15rem;
+    background: var(--bg-alabaster);
+    padding: 0.26rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-subtle);
+  }
+
+  nav.nav-links button {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.44rem 0.7rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+  }
+
+  nav.nav-links button:hover {
+    color: var(--earth);
+    background: rgba(163, 230, 53, 0.24);
+  }
+
+  nav.nav-links button.active {
+    background: var(--earth);
+    color: #FFFFFF;
+    box-shadow: 0 3px 10px rgba(35, 25, 18, 0.18);
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex-shrink: 0;
+  }
+
+  .lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    background: var(--bg-earth-tint);
+    border: 1.5px solid var(--border-strong);
+    border-radius: 999px;
+    padding: 0.18rem;
+    gap: 0.15rem;
+  }
+
+  .lang-toggle button {
+    border: none;
+    background: transparent;
+    color: var(--earth);
+    font-family: inherit;
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 0.28rem 0.58rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+
+  .lang-toggle button.active {
+    background: var(--earth);
+    color: var(--lemon);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    border: none;
+    border-radius: 999px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.83rem;
+    padding: 0.6rem 1.15rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+  }
+
+  .btn-lemon {
+    background: var(--lemon);
+    color: var(--earth);
+    box-shadow: 0 4px 14px rgba(163, 230, 53, 0.38);
+  }
+
+  .btn-lemon:hover {
+    background: var(--lemon-vivid);
+    transform: translateY(-1px);
+  }
+
+  .btn-whatsapp {
+    background: #16A34A;
+    color: #FFFFFF;
+  }
+
+  .btn-whatsapp:hover {
+    background: #15803D;
+    transform: translateY(-1px);
+  }
+
+  .btn-earth {
+    background: var(--earth);
+    color: #FFFFFF;
+  }
+
+  .btn-earth:hover {
+    background: var(--earth-mid);
+    transform: translateY(-1px);
+  }
+
+  .btn-outline {
+    background: #FFFFFF;
+    color: var(--earth);
+    border: 1.5px solid var(--border-strong);
+  }
+
+  .btn-outline:hover {
+    border-color: var(--earth);
+    background: var(--bg-alabaster);
+  }
+
+  .cart-pill {
+    position: relative;
+    background: var(--bg-alabaster);
+    border: 1.5px solid var(--border-subtle);
+    color: var(--earth);
+    padding: 0.48rem 0.85rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .cart-badge {
+    background: var(--lemon);
+    color: var(--earth);
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 0.1rem 0.42rem;
+    border-radius: 999px;
+  }
+
+  .mobile-menu-btn {
+    display: none;
+    background: var(--bg-alabaster);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 0.48rem 0.72rem;
+    font-weight: 700;
+    color: var(--earth);
+    cursor: pointer;
+  }
+
+  /* Toast notification banner */
+  .toast-banner {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 1500;
+    background: var(--earth);
+    color: #FFFFFF;
+    border: 2px solid var(--lemon);
+    border-radius: var(--radius-md);
+    padding: 0.9rem 1.25rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    box-shadow: var(--shadow-lg);
+    display: none;
+    align-items: center;
+    gap: 0.65rem;
+    max-width: 390px;
+  }
+
+  .toast-banner.show {
+    display: flex;
+    animation: fadeIn 0.25s ease;
+  }
+
+  /* Page routing */
+  .page-view {
+    display: none;
+    animation: fadeIn 0.3s ease;
+  }
+
+  .page-view.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .container {
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  /* Hero Spotlight */
+  .hero-spotlight {
+    padding: 1.5rem 1.5rem 2.5rem;
+    max-width: 1380px;
+    margin: 0 auto;
+  }
+
+  .spotlight-frame {
+    position: relative;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    background: var(--earth);
+    color: #FFFFFF;
+    min-height: 530px;
+    display: grid;
+    grid-template-columns: 1.22fr 0.78fr;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(163, 230, 53, 0.25);
+  }
+
+  .spotlight-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.34;
+    transition: background-image 0.5s ease, transform 0.8s ease;
+  }
+
+  .spotlight-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, rgba(35, 25, 18, 0.97) 0%, rgba(35, 25, 18, 0.86) 54%, rgba(35, 25, 18, 0.52) 100%);
+  }
+
+  .spotlight-content {
+    position: relative;
+    z-index: 2;
+    padding: 3.1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.65rem;
+  }
+
+  .eyebrow-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(163, 230, 53, 0.16);
+    border: 1px solid rgba(163, 230, 53, 0.45);
+    color: var(--lemon-vivid);
+    padding: 0.38rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    width: fit-content;
+  }
+
+  .pulse-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--lemon);
+    box-shadow: 0 0 0 4px rgba(163, 230, 53, 0.25);
+  }
+
+  .spotlight-title {
+    font-size: clamp(2.1rem, 4.1vw, 3.55rem);
+    line-height: 1.07;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: #FFFFFF;
+  }
+
+  .spotlight-title em {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--lemon);
+    font-size: 1.12em;
+  }
+
+  .spotlight-desc {
+    font-size: 1.03rem;
+    color: rgba(255, 255, 255, 0.84);
+    max-width: 60ch;
+  }
+
+  .spotlight-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  .spotlight-panel {
+    position: relative;
+    z-index: 2;
+    padding: 2.15rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.95rem;
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(10px);
+  }
+
+  .telemetry-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(163, 230, 53, 0.25);
+    border-radius: var(--radius-md);
+    padding: 1.05rem 1.2rem;
+  }
+
+  .telemetry-card small {
+    display: block;
+    font-size: 0.71rem;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--lemon-vivid);
+    font-weight: 700;
+    margin-bottom: 0.22rem;
+  }
+
+  .telemetry-card strong {
+    font-size: 1.28rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    display: block;
+  }
+
+  .telemetry-card span {
+    font-size: 0.81rem;
+    color: rgba(255, 255, 255, 0.74);
+  }
+
+  /* Horizontal Interactive Feature Rail */
+  .rail-section {
+    padding: 1rem 0 2.5rem;
+  }
+
+  .rail-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 1.2rem;
+    gap: 1rem;
+  }
+
+  .rail-track {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+  }
+
+  .rail-card {
+    background: var(--bg-alabaster);
+    border: 1.5px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .rail-card:hover, .rail-card.selected {
+    transform: translateY(-6px);
+    border-color: var(--lemon-deep);
+    box-shadow: var(--shadow-md);
+    background: #FFFFFF;
+  }
+
+  .rail-card-img {
+    height: 145px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+
+  .rail-tag {
+    position: absolute;
+    top: 0.65rem;
+    left: 0.65rem;
+    background: var(--earth);
+    color: var(--lemon);
+    font-size: 0.68rem;
+    font-weight: 800;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .rail-card-body {
+    padding: 1.1rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.65rem;
+  }
+
+  .rail-card-body h3 {
+    font-size: 1.02rem;
+    font-weight: 800;
+    color: var(--earth);
+  }
+
+  .rail-card-body p {
+    font-size: 0.83rem;
+    color: var(--text-muted);
+  }
+
+  /* Section Headings */
+  .section-block {
+    padding: 3.25rem 0;
+  }
+
+  .section-alabaster {
+    background: var(--bg-alabaster);
+    border-top: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .section-earth {
+    background: var(--earth);
+    color: #FFFFFF;
+  }
+
+  .kicker {
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--lemon-deep);
+    display: block;
+    margin-bottom: 0.42rem;
+  }
+
+  .section-earth .kicker {
+    color: var(--lemon);
+  }
+
+  h2.section-title {
+    font-size: clamp(1.8rem, 3.1vw, 2.65rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+    color: var(--earth);
+    margin-bottom: 0.7rem;
+  }
+
+  .section-earth h2.section-title {
+    color: #FFFFFF;
+  }
+
+  .lead-text {
+    font-size: 1.02rem;
+    color: var(--text-muted);
+    max-width: 70ch;
+  }
+
+  .section-earth .lead-text {
+    color: rgba(255, 255, 255, 0.8);
+  }
+
+  /* Grids & Cards */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+  }
+
+  .card {
+    background: #FFFFFF;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 1.6rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  /* Corridor Matrix Tabs */
+  .city-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.6rem 0 1.2rem;
+  }
+
+  .city-tab {
+    padding: 0.52rem 1rem;
+    border-radius: 999px;
+    border: 1.5px solid var(--border-strong);
+    background: #FFFFFF;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.83rem;
+    color: var(--earth);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .city-tab.active, .city-tab:hover {
+    background: var(--lemon);
+    border-color: var(--earth);
+    color: var(--earth);
+  }
+
+  /* Before/After Drainage Slider */
+  .ba-container {
+    position: relative;
+    width: 100%;
+    height: 390px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    user-select: none;
+    border: 2px solid var(--earth);
+    box-shadow: var(--shadow-md);
+  }
+
+  .ba-layer {
+    position: absolute;
+    inset: 0;
+  }
+
+  .ba-before {
+    width: 50%;
+    overflow: hidden;
+    border-right: 3px solid var(--lemon);
+  }
+
+  .ba-label {
+    position: absolute;
+    bottom: 1rem;
+    padding: 0.4rem 0.85rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    z-index: 3;
+  }
+
+  .ba-label-left {
+    left: 1rem;
+    background: var(--earth);
+    color: #FFFFFF;
+  }
+
+  .ba-label-right {
+    right: 1rem;
+    background: var(--lemon);
+    color: var(--earth);
+  }
+
+  .ba-range {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: ew-resize;
+    z-index: 5;
+  }
+
+  .ba-handle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--lemon);
+    color: var(--earth);
+    border: 3px solid var(--earth);
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+    z-index: 4;
+    pointer-events: none;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.35);
+  }
+
+  /* Tables & Forms */
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    background: #FFFFFF;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+
+  th {
+    background: var(--earth);
+    color: #FFFFFF;
+    font-size: 0.77rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.9rem 1.05rem;
+  }
+
+  td {
+    padding: 0.9rem 1.05rem;
+    border-bottom: 1px solid var(--border-subtle);
+    font-size: 0.9rem;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  tr:hover td {
+    background: var(--bg-alabaster);
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.38rem;
+    margin-bottom: 0.95rem;
+  }
+
+  .form-group label {
+    font-size: 0.81rem;
+    font-weight: 700;
+    color: var(--earth);
+  }
+
+  input, select, textarea {
+    width: 100%;
+    padding: 0.7rem 0.92rem;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border-strong);
+    font-family: inherit;
+    font-size: 0.91rem;
+    color: var(--text-main);
+    background: #FFFFFF;
+    transition: border-color 0.2s ease;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--lemon-deep);
+  }
+
+  input[type="range"] {
+    padding: 0;
+    border: none;
+    accent-color: var(--lemon-deep);
+  }
+
+  .pill-badge {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.73rem;
+    font-weight: 700;
+    background: rgba(163, 230, 53, 0.28);
+    color: var(--lemon-dark);
+  }
+
+  .pill-danger {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.73rem;
+    font-weight: 700;
+    background: #FEE2E2;
+    color: #991B1B;
+  }
+
+  /* Quiz UI */
+  .quiz-option {
+    width: 100%;
+    text-align: left;
+    padding: 0.95rem 1.15rem;
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--border-strong);
+    background: #FFFFFF;
+    font-family: inherit;
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: var(--earth);
+    cursor: pointer;
+    transition: all 0.18s ease;
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .quiz-option:hover:not(:disabled) {
+    border-color: var(--earth);
+    background: var(--bg-alabaster);
+  }
+
+  .quiz-option.correct {
+    background: rgba(163, 230, 53, 0.32);
+    border-color: var(--lemon-deep);
+    color: var(--earth);
+  }
+
+  .quiz-option.wrong {
+    background: #FEE2E2;
+    border-color: #DC2626;
+    color: #7F1D1D;
+  }
+
+  /* Slide-Over Drawer & Modal */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(35, 25, 18, 0.55);
+    backdrop-filter: blur(4px);
+    z-index: 1100;
+    display: none;
+    justify-content: flex-end;
+  }
+
+  .drawer-backdrop.open {
+    display: flex;
+  }
+
+  .drawer-panel {
+    width: min(470px, 100vw);
+    background: #FFFFFF;
+    height: 100%;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-y: auto;
+    box-shadow: -12px 0 40px rgba(0,0,0,0.2);
+  }
+
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(35, 25, 18, 0.72);
+    backdrop-filter: blur(6px);
+    z-index: 1200;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .modal-card {
+    background: #FFFFFF;
+    border-radius: var(--radius-xl);
+    max-width: 680px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 2rem;
+    border: 2px solid var(--earth);
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* Footer */
+  footer.site-footer {
+    background: var(--earth);
+    color: rgba(255, 255, 255, 0.8);
+    padding: 4rem 0 2.25rem;
+    border-top: 4px solid var(--lemon);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 2rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    margin-top: 0.85rem;
+  }
+
+  .footer-links button, .footer-links a {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.76);
+    font-family: inherit;
+    font-size: 0.88rem;
+    text-align: left;
+    cursor: pointer;
+    text-decoration: none;
+    padding: 0;
+  }
+
+  .footer-links button:hover, .footer-links a:hover {
+    color: var(--lemon);
+  }
+
+  /* Interactive Northern Map Pinboard */
+  .north-map-box {
+    background: var(--earth);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem;
+    border: 2px solid var(--earth);
+    box-shadow: var(--shadow-md);
+    color: #FFFFFF;
+  }
+
+  .map-pin {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+
+  .map-pin:hover circle.pin-core,
+  .map-pin.active circle.pin-core {
+    fill: #FFFFFF;
+    stroke: #A3E635;
+    stroke-width: 4;
+  }
+
+  /* A4 Print Isolation for Posters, Slips & Certificates */
+  @media print {
+    body * {
+      visibility: hidden;
+    }
+    #universalModal, #universalModal * {
+      visibility: visible;
+    }
+    #universalModal {
+      position: absolute;
+      inset: 0;
+      background: #FFFFFF !important;
+      padding: 0 !important;
+    }
+    .modal-card {
+      border: none !important;
+      box-shadow: none !important;
+      max-width: 100% !important;
+      max-height: none !important;
+      padding: 0.5rem !important;
+    }
+    .no-print {
+      display: none !important;
+    }
+  }
+
+  @media (max-width: 1240px) {
+    .rail-track { grid-template-columns: repeat(3, 1fr); }
+    nav.nav-links button { padding: 0.42rem 0.6rem; font-size: 0.75rem; }
+  }
+
+  @media (max-width: 1024px) {
+    .spotlight-frame { grid-template-columns: 1fr; }
+    .spotlight-panel { border-left: none; border-top: 1px solid rgba(255,255,255,0.12); }
+    .rail-track, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .grid-3, .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 920px) {
+    nav.nav-links {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 1rem;
+      right: 1rem;
+      flex-direction: column;
+      border-radius: var(--radius-lg);
+      padding: 0.75rem;
+      box-shadow: var(--shadow-lg);
+    }
+    nav.nav-links.open { display: flex; }
+    .mobile-menu-btn { display: inline-flex; }
+    .grid-2, .grid-3, .rail-track, .grid-4, .footer-grid { grid-template-columns: 1fr; }
+    .spotlight-content { padding: 1.85rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP NAVIGATION -->
+<header class="topbar">
+  <div class="nav-inner">
+    <a class="brand-logo" onclick="navigateTo('home')" aria-label="doti-doti Home">
+      <div class="brand-mark">
+        <svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M14 3.5C19.799 3.5 24.5 8.20101 24.5 14C24.5 16.58 23.569 18.943 22.024 20.772" stroke="#A3E635" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M22 16.5V21.2H17.3" stroke="#A3E635" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14 24.5C8.20101 24.5 3.5 19.799 3.5 14C3.5 11.42 4.431 9.057 5.976 7.228" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M6 11.5V6.8H10.7" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="14" cy="14" r="3.2" fill="#A3E635"/>
+        </svg>
+      </div>
+      <div class="brand-wordmark">
+        <strong>doti-doti</strong>
+        <span data-i18n="brandTag">Northern Circular Grid</span>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="mainNav">
+      <button data-route="home" class="active" onclick="navigateTo('home')" data-i18n="navHome">Home</button>
+      <button data-route="north-crisis" onclick="navigateTo('north-crisis')" data-i18n="navNorth">North &amp; Drainage</button>
+      <button data-route="prices" onclick="navigateTo('prices')" data-i18n="navRates">Scrap Rates</button>
+      <button data-route="store-epr" onclick="navigateTo('store-epr')" data-i18n="navStore">Eco-Store &amp; 2026 EPR</button>
+      <button data-route="franchise" onclick="navigateTo('franchise')" data-i18n="navHubs">Micro-Hubs &amp; Margins</button>
+      <button data-route="gallery" onclick="navigateTo('gallery')" data-i18n="navGallery">Field Gallery</button>
+      <button data-route="quiz" onclick="navigateTo('quiz')" data-i18n="navQuiz">Waste Quiz</button>
+      <button data-route="pickup" onclick="navigateTo('pickup')" data-i18n="navPickup">Pickup &amp; Hubs</button>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="lang-toggle" role="group" aria-label="Language Switcher">
+        <button id="langBtn-en" class="active" onclick="setLanguage('en')">EN</button>
+        <button id="langBtn-ha" onclick="setLanguage('ha')">HAUSA</button>
+      </div>
+      <button class="cart-pill" onclick="toggleCart(true)" title="Open Pro-Forma Order Cart">
+        <span data-i18n="cartBtn">Cart</span>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+      <button class="btn btn-lemon" onclick="navigateTo('pickup')" data-i18n="bookPickupBtn">Book Pickup</button>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()">Menu</button>
+    </div>
+  </div>
+</header>
+
+<!-- ========================================================= -->
+<!-- PAGE 1: HOME & SPOTLIGHT                                  -->
+<!-- ========================================================= -->
+<main id="page-home" class="page-view active">
+  <section class="hero-spotlight">
+    <div class="spotlight-frame">
+      <div class="spotlight-bg" id="spotlightBg" style="background-image:url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1400&q=80');"></div>
+      <div class="spotlight-gradient"></div>
+
+      <div class="spotlight-content">
+        <div class="eyebrow-pill">
+          <span class="pulse-dot"></span>
+          <span id="spotlightEyebrow">Northern Nigeria Circular Infrastructure • 2026 EPR Ready</span>
+        </div>
+
+        <div>
+          <h1 class="spotlight-title" id="spotlightTitle">
+            Turning Northern Nigeria's <em>plastic &amp; organic waste</em> into flood-free drains, durable pavers &amp; verified EPR recovery.
+          </h1>
+          <p class="spotlight-desc" id="spotlightDesc" style="margin-top:1rem;">
+            Built specifically for Kano, Kaduna, Abuja FCT, Sokoto, Zaria, Bauchi, Maiduguri, and Yola—connecting neighborhood <em>Mai Bola</em> collectors, weighbridge transparency, recycled construction blocks, micro-hub franchises, and auditable 2026 Plastic Waste Control compliance.
+          </p>
+        </div>
+
+        <div class="spotlight-actions">
+          <button class="btn btn-lemon" onclick="navigateTo('prices')" data-i18n="heroCta1">Calculate Scrap Payout (₦/kg)</button>
+          <button class="btn btn-outline" style="background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(255,255,255,0.35);" onclick="navigateTo('store-epr')" data-i18n="heroCta2">Explore Eco-Store &amp; Corporate EPR</button>
+        </div>
+      </div>
+
+      <div class="spotlight-panel">
+        <div class="telemetry-card">
+          <small data-i18n="tele1Label">Regulatory Anchor (Nigeria)</small>
+          <strong data-i18n="tele1Title">2026 Plastic Waste &amp; EPR Rules</strong>
+          <span data-i18n="tele1Desc">National Environmental (Plastic Waste Control) Regulations mandate producer take-back &amp; recycled content tracking.</span>
+        </div>
+        <div class="telemetry-card">
+          <small data-i18n="tele2Label">Northern Drainage Priority</small>
+          <strong data-i18n="tele2Title">Pure-Water Sachet &amp; Film Capture</strong>
+          <span data-i18n="tele2Desc">Intercepting wind-blown LDPE/PP film before seasonal rains block urban kwata storm channels.</span>
+        </div>
+        <div class="telemetry-card">
+          <small data-i18n="tele3Label">Direct Operations Desk</small>
+          <strong class="mono" style="font-size:0.98rem;">hephzibahvictor29@gmail.com</strong>
+          <span data-i18n="tele3Desc">B2B feedstock quotes, bulk eco-pavers, EPR retainers, facility audits &amp; micro-hub onboarding.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Horizontal Feature Rail -->
+    <div class="rail-section" style="margin-top:2rem;">
+      <div class="rail-header">
+        <div>
+          <span class="kicker" data-i18n="railKicker">Interactive System Modules</span>
+          <h2 class="section-title" style="font-size:1.75rem;margin:0;" data-i18n="railHeading">Select a doti-doti revenue &amp; recovery engine</h2>
+        </div>
+        <span class="mono" style="font-size:0.8rem;color:var(--earth-soft);" data-i18n="railHint">Hover to preview • Click to launch</span>
+      </div>
+
+      <div class="rail-track">
+        <div class="rail-card selected" onmouseenter="setSpotlight(0)" onclick="navigateTo('prices')">
+          <div class="rail-card-img" style="background-image:url('https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=800&q=80');">
+            <span class="rail-tag">01 • Weighbridge</span>
+          </div>
+          <div class="rail-card-body">
+            <div>
+              <h3 data-i18n="rail1Title">Live Scrap Rates &amp; Slip</h3>
+              <p data-i18n="rail1Desc">12 sorted grades from Clear PET &amp; Pure-Water Sachets to HDPE, Copper &amp; Cardboard.</p>
+            </div>
+            <strong style="font-size:0.81rem;color:var(--lemon-deep);">Open Calculator →</strong>
+          </div>
+        </div>
+
+        <div class="rail-card" onmouseenter="setSpotlight(1)" onclick="navigateTo('store-epr')">
+          <div class="rail-card-img" style="background-image:url('https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=800&q=80');">
+            <span class="rail-tag">02 • Eco-Store</span>
+          </div>
+          <div class="rail-card-body">
+            <div>
+              <h3 data-i18n="rail2Title">Pavers, Grates &amp; Posts</h3>
+              <p data-i18n="rail2Desc">Volume-tiered plastic-sand pavers, drainage covers &amp; termite-proof fencing posts.</p>
+            </div>
+            <strong style="font-size:0.81rem;color:var(--lemon-deep);">Order &amp; Pro-Forma →</strong>
+          </div>
+        </div>
+
+        <div class="rail-card" onmouseenter="setSpotlight(2)" onclick="navigateTo('store-epr')">
+          <div class="rail-card-img" style="background-image:url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80');">
+            <span class="rail-tag">03 • 2026 EPR</span>
+          </div>
+          <div class="rail-card-body">
+            <div>
+              <h3 data-i18n="rail3Title">Corporate EPR &amp; Feedstock</h3>
+              <p data-i18n="rail3Desc">Auditable recovery manifests for bottlers &amp; FMCGs plus hot-washed PET/HDPE supply.</p>
+            </div>
+            <strong style="font-size:0.81rem;color:var(--lemon-deep);">Build EPR Quote →</strong>
+          </div>
+        </div>
+
+        <div class="rail-card" onmouseenter="setSpotlight(4)" onclick="navigateTo('franchise')">
+          <div class="rail-card-img" style="background-image:url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80');">
+            <span class="rail-tag">04 • Franchising</span>
+          </div>
+          <div class="rail-card-body">
+            <div>
+              <h3 data-i18n="rail4Title">Micro-Hub ROI &amp; Margins</h3>
+              <p data-i18n="rail4Desc">Unit economics planner for neighborhood aggregation hubs &amp; contamination controls.</p>
+            </div>
+            <strong style="font-size:0.81rem;color:var(--lemon-deep);">Simulate Hub Profit →</strong>
+          </div>
+        </div>
+
+        <div class="rail-card" onmouseenter="setSpotlight(3)" onclick="navigateTo('north-crisis')">
+          <div class="rail-card-img" style="background-image:url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80');">
+            <span class="rail-tag">05 • North Grid</span>
+          </div>
+          <div class="rail-card-body">
+            <div>
+              <h3 data-i18n="rail5Title">8-City Kwata Diagnostics</h3>
+              <p data-i18n="rail5Desc">Tricycle logistics for narrow Unguwanni lanes &amp; Before/After drainage recovery.</p>
+            </div>
+            <strong style="font-size:0.81rem;color:var(--lemon-deep);">Inspect Corridors →</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-Stage Circular Value Chain Architecture -->
+  <section class="section-block section-earth">
+    <div class="container">
+      <span class="kicker" data-i18n="chainKicker">Closed-Loop Engineering</span>
+      <h2 class="section-title" data-i18n="chainTitle">The 4-Stage doti-doti Northern Circular Value Chain</h2>
+      <p class="lead-text" data-i18n="chainLead">From narrow residential lanes and bustling markets to industrial polymers, drainage infrastructure, and Sahelian soil restoration.</p>
+
+      <div class="grid-4" style="margin-top:2rem;">
+        <div class="telemetry-card">
+          <small>Stage 01 • Intake</small>
+          <strong>Ward &amp; Keke Aggregation</strong>
+          <span>Motorized tricycles and calibrated ward drop-off cages pay instant cash or Eco-Credit to households and Mai Bola collectors.</span>
+        </div>
+        <div class="telemetry-card">
+          <small>Stage 02 • Beneficiation</small>
+          <strong>Resin Sorting, Wash &amp; Flake</strong>
+          <span>De-labeling, color separation, closed-loop hot washing, and hydraulic baling ensure &lt;1% moisture and zero PVC cross-contamination.</span>
+        </div>
+        <div class="telemetry-card">
+          <small>Stage 03 • Eco-Manufacturing</small>
+          <strong>Pavers, Grates &amp; Compost</strong>
+          <span>Low-grade LDPE sachet films become interlocking pavers &amp; kwata covers, while market organics cure into Doti-Compost.</span>
+        </div>
+        <div class="telemetry-card">
+          <small>Stage 04 • Compliance &amp; Offtake</small>
+          <strong>2026 EPR &amp; Factory Supply</strong>
+          <span>Auditable batch manifests satisfy 2026 producer take-back mandates while supplying clean flakes to domestic manufacturers.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Commercial Conversion Funnel Strip -->
+  <section class="section-block section-alabaster">
+    <div class="container">
+      <span class="kicker">End-to-End Commercial Conversion Funnel</span>
+      <h2 class="section-title">How doti-doti turns website traffic into recurring B2B &amp; B2G revenue</h2>
+      <p class="lead-text">Every page connects raw material intake directly to higher-margin processed feedstock, finished construction goods, institutional retainers, and 2026 EPR compliance contracts.</p>
+
+      <div class="grid-4" style="margin-top:2rem;">
+        <div class="card">
+          <span class="pill-badge">01 • Finished Eco-Goods</span>
+          <h3 style="margin:0.75rem 0 0.4rem;color:var(--earth);">Volume-Tiered Eco-Store</h3>
+          <p style="font-size:0.88rem;color:var(--text-muted);">Automatic 7% and 12% bulk discounts on interlocking pavers, drainage slabs, and HDPE posts with instant pro-forma invoicing for contractors and estates.</p>
+          <button class="btn btn-outline" style="margin-top:1rem;width:100%;" onclick="navigateTo('store-epr')">Open Eco-Store →</button>
+        </div>
+        <div class="card">
+          <span class="pill-badge">02 • 2026 EPR Compliance</span>
+          <h3 style="margin:0.75rem 0 0.4rem;color:var(--earth);">Producer Take-Back Retainers</h3>
+          <p style="font-size:0.88rem;color:var(--text-muted);">Live monthly recovery configurator and sample compliance manifest helping beverage and FMCG brands document plastic recovery across Northern states.</p>
+          <button class="btn btn-outline" style="margin-top:1rem;width:100%;" onclick="navigateTo('store-epr'); switchRevTab('epr');">Configure EPR →</button>
+        </div>
+        <div class="card">
+          <span class="pill-badge">03 • Clean Industrial Feedstock</span>
+          <h3 style="margin:0.75rem 0 0.4rem;color:var(--earth);">B2B Polymer Offtake</h3>
+          <p style="font-size:0.88rem;color:var(--text-muted);">Hot-washed PET flakes, baled PET, HDPE regrind, and densified LDPE sachet agglomerate priced for consistent factory supply contracts.</p>
+          <button class="btn btn-outline" style="margin-top:1rem;width:100%;" onclick="navigateTo('store-epr'); switchRevTab('b2b');">Request Feedstock →</button>
+        </div>
+        <div class="card">
+          <span class="pill-badge">04 • Micro-Hub Franchises</span>
+          <h3 style="margin:0.75rem 0 0.4rem;color:var(--earth);">Asset-Light Aggregation</h3>
+          <p style="font-size:0.88rem;color:var(--text-muted);">Partner depots equipped with calibrated scales, sorting cages, and strict moisture/sand shrinkage rules to scale intake without fleet bloat.</p>
+          <button class="btn btn-outline" style="margin-top:1rem;width:100%;" onclick="navigateTo('franchise')">Simulate ROI →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========================================================= -->
+<!-- PAGE 2: NORTHERN NIGERIA WASTE & DRAINAGE DIAGNOSTICS     -->
+<!-- ========================================================= -->
+<main id="page-north-crisis" class="page-view">
+  <section class="section-block">
+    <div class="container">
+      <span class="kicker" data-i18n="northKicker">Grounded Regional Engineering</span>
+      <h2 class="section-title" data-i18n="northTitle">Why recycling in Northern Nigeria requires a different blueprint</h2>
+      <p class="lead-text" data-i18n="northLead">Standard heavy compactor trucks fail in historic high-density wards, while Harmattan winds blow light sachet films straight into open storm drains before peak August rains.</p>
+
+      <!-- Interactive Northern Corridor & Drainage Map Pinboard -->
+      <div class="grid-2" style="margin-top:2rem;align-items:stretch;">
+        <div class="north-map-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;">
+            <span class="mono" style="font-size:0.76rem;color:var(--lemon);font-weight:700;" data-i18n="mapBadge">INTERACTIVE 8-CITY CORRIDOR PINBOARD</span>
+            <span style="font-size:0.76rem;color:rgba(255,255,255,0.75);" data-i18n="mapHint">Click a city pin to inspect</span>
+          </div>
+          <svg viewBox="0 0 640 360" width="100%" style="background:rgba(255,255,255,0.04);border-radius:16px;border:1px solid rgba(163,230,53,0.22);">
+            <!-- Stylized Northern Nigeria Sahel & Savanna Silhouette -->
+            <path d="M55,68 L175,38 L315,44 L455,34 L585,62 L572,185 L515,295 L385,328 L245,320 L135,275 L65,175 Z" fill="#32241A" stroke="#A3E635" stroke-width="2" stroke-dasharray="6 4"/>
+            <!-- River Niger & River Benue Hydrological Lines -->
+            <path d="M72,195 Q165,220 245,265 T355,318" fill="none" stroke="#38BDF8" stroke-width="3" opacity="0.55"/>
+            <path d="M545,215 Q445,250 355,280 T245,265" fill="none" stroke="#38BDF8" stroke-width="3" opacity="0.55"/>
+            <!-- Corridor Logistics Connecting Lines -->
+            <g stroke="#A3E635" stroke-width="1.5" opacity="0.45">
+              <line x1="125" y1="78" x2="275" y2="95"/>
+              <line x1="275" y1="95" x2="245" y2="145"/>
+              <line x1="245" y1="145" x2="232" y2="188"/>
+              <line x1="232" y1="188" x2="255" y2="252"/>
+              <line x1="275" y1="95" x2="355" y2="152"/>
+              <line x1="355" y1="152" x2="515" y2="92"/>
+              <line x1="355" y1="152" x2="485" y2="225"/>
+            </g>
+            <!-- City Pins: 0=Kano, 1=Kaduna, 2=Abuja FCT, 3=Sokoto, 4=Zaria, 5=Bauchi, 6=Maiduguri, 7=Yola -->
+            <g class="map-pin active" id="mapPin-0" onclick="selectCity(0)">
+              <circle cx="275" cy="95" r="14" fill="#A3E635" opacity="0.25"/>
+              <circle class="pin-core" cx="275" cy="95" r="7" fill="#A3E635"/>
+              <text x="275" y="78" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">Kano</text>
+            </g>
+            <g class="map-pin" id="mapPin-1" onclick="selectCity(1)">
+              <circle cx="232" cy="188" r="14" fill="#A3E635" opacity="0.25"/>
+              <circle class="pin-core" cx="232" cy="188" r="7" fill="#A3E635"/>
+              <text x="195" y="192" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="end">Kaduna</text>
+            </g>
+            <g class="map-pin" id="mapPin-2" onclick="selectCity(2)">
+              <circle cx="255" cy="252" r="14" fill="#A3E635" opacity="0.25"/>
+              <circle class="pin-core" cx="255" cy="252" r="7" fill="#A3E635"/>
+              <text x="255" y="274" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">Abuja FCT</text>
+            </g>
+            <g class="map-pin" id="mapPin-3" onclick="selectCity(3)">
+              <circle cx="125" cy="78" r="14" fill="#A3E635" opacity="0.25"/>
+              <circle class="pin-core" cx="125" cy="78" r="7" fill="#A3E635"/>
+              <text x="125" y="61" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">Sokoto</text>
+            </g>
+            <g class="map-pin" id="mapPin-4" onclick="selectCity(4)">
+              <circle cx="245" cy="145" r="14" fill="#A3E635" opacity="0.25"/>
+              <circle class="pin-core" cx="245" cy="145" r="7" fill="#A3E635"/>
+              <text x="215" y="148" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="end">Zaria</text>
+            </g>
+            <g class="map-pin" id="mapPin-5" onclick="selectCity(5)">
+              <circle cx="355" cy="152" r="14" fill="#A3E635" opacity="0.25"/>
+              <circle class="pin-core" cx="355" cy="152" r="7" fill="#A3E635"/>
+              <text x="355" y="135" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">Bauchi</text>
+            </g>
+            <g class="map-pin" id="mapPin-6" onclick="selectCity(6)">
+              <circle cx="515" cy="92" r="14" fill="#A3E635" opacity="0.25"/>
+              <circle class="pin-core" cx="515" cy="92" r="7" fill="#A3E635"/>
+              <text x="515" y="75" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">Maiduguri</text>
+            </g>
+            <g class="map-pin" id="mapPin-7" onclick="selectCity(7)">
+              <circle cx="485" cy="225" r="14" fill="#A3E635" opacity="0.25"/>
+              <circle class="pin-core" cx="485" cy="225" r="7" fill="#A3E635"/>
+              <text x="485" y="247" fill="#FFFFFF" font-size="12" font-weight="800" text-anchor="middle">Yola / Jimeta</text>
+            </g>
+          </svg>
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-top:0.75rem;font-size:0.78rem;color:rgba(255,255,255,0.8);">
+            <span>● <strong style="color:var(--lemon);">13 Active Ward Hubs</strong></span>
+            <span>● <strong style="color:#38BDF8;">Niger / Benue Drainage Basins</strong></span>
+          </div>
+        </div>
+
+        <div id="cityDetailPanel" style="display:flex;flex-direction:column;gap:1rem;"></div>
+      </div>
+
+      <!-- Interactive 8-City Northern Readiness Matrix Tabs -->
+      <div class="city-tabs" id="cityTabs"></div>
+
+      <!-- Interactive Before/After Kwata Drainage Slider with Custom Crisp Vector Visuals -->
+      <div style="margin-top:3.5rem;">
+        <div class="grid-2" style="align-items:center;">
+          <div>
+            <span class="kicker">Interactive Field Comparison</span>
+            <h2 class="section-title" style="font-size:2rem;">Drag to compare blocked vs. recovered <em>kwata</em> storm channels</h2>
+            <p class="lead-text" style="font-size:0.96rem;">
+              When pure-water sachets, carrier bags (<em>leda</em>), and silt choke neighborhood drains, heavy downpours trigger flash flooding and stagnant vector breeding. doti-doti pairs upstream sachet buyback with recycled plastic-sand drainage covers.
+            </p>
+            <div style="margin-top:1.25rem;display:flex;flex-direction:column;gap:0.65rem;">
+              <div class="card" style="padding:1rem 1.25rem;">
+                <strong>1. Upstream Sachet &amp; Bottle Interception:</strong> Daily tricycle (<em>Keke</em>) sweeps from markets, motor parks, and households before film enters gutters.
+              </div>
+              <div class="card" style="padding:1rem 1.25rem;">
+                <strong>2. Recycled Drainage Grates &amp; Pavers:</strong> Recovered LDPE/HDPE is melted with clean quarry sand to cast non-rusting, theft-resistant drainage covers.
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="ba-container" id="baSliderBox">
+              <!-- AFTER LAYER: Clean Flowing Channel + Eco-Paved Verge -->
+              <div class="ba-layer" style="background:linear-gradient(180deg,#E0F2FE 0%,#F8FAF6 48%,#D9F99D 100%);">
+                <svg viewBox="0 0 800 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <!-- Sky & Sahelian Horizon -->
+                  <rect width="800" height="175" fill="#E0F2FE"/>
+                  <circle cx="670" cy="65" r="32" fill="#FDE047" opacity="0.85"/>
+                  <!-- Clean Street & Eco-Pavers -->
+                  <rect y="175" width="800" height="245" fill="#E7E5E4"/>
+                  <rect y="175" width="800" height="55" fill="#A3E635" opacity="0.35"/>
+                  <!-- Interlocking Eco-Paver Pattern -->
+                  <g fill="#78716C" opacity="0.45">
+                    <rect x="40" y="185" width="55" height="16" rx="4"/>
+                    <rect x="105" y="185" width="55" height="16" rx="4"/>
+                    <rect x="170" y="185" width="55" height="16" rx="4"/>
+                    <rect x="490" y="185" width="55" height="16" rx="4"/>
+                    <rect x="555" y="185" width="55" height="16" rx="4"/>
+                    <rect x="620" y="185" width="55" height="16" rx="4"/>
+                  </g>
+                  <!-- Concrete Kwata Channel Walls -->
+                  <polygon points="180,230 620,230 690,420 110,420" fill="#57534E"/>
+                  <!-- Clear Flowing Stormwater -->
+                  <polygon points="210,255 590,255 645,420 155,420" fill="#0284C7"/>
+                  <path d="M250 295 Q340 285 430 295 T580 295" stroke="#BAE6FD" stroke-width="4" fill="none" stroke-linecap="round"/>
+                  <path d="M220 345 Q330 335 440 345 T610 345" stroke="#BAE6FD" stroke-width="5" fill="none" stroke-linecap="round"/>
+                  <!-- Recycled Plastic-Sand Drainage Grates -->
+                  <g fill="#231912" stroke="#A3E635" stroke-width="2">
+                    <rect x="240" y="232" width="110" height="22" rx="4"/>
+                    <rect x="450" y="232" width="110" height="22" rx="4"/>
+                  </g>
+                  <!-- Clean doti-doti Ward Sorting Cage -->
+                  <rect x="655" y="115" width="95" height="80" rx="8" fill="#231912" stroke="#A3E635" stroke-width="3"/>
+                  <text x="702" y="152" fill="#A3E635" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">doti-doti</text>
+                  <text x="702" y="170" fill="#FFFFFF" font-family="sans-serif" font-size="10" text-anchor="middle">WARD CAGE</text>
+                </svg>
+                <span class="ba-label ba-label-right">After: Clear Channel &amp; Eco-Paved Verge</span>
+              </div>
+
+              <!-- BEFORE LAYER: Blocked Plastic-Choked Kwata Drain -->
+              <div class="ba-layer ba-before" id="baBeforeLayer">
+                <svg viewBox="0 0 800 420" width="800" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <!-- Dusty Harmattan Haze -->
+                  <rect width="800" height="175" fill="#FDE68A" opacity="0.65"/>
+                  <rect y="175" width="800" height="245" fill="#D6D3D1"/>
+                  <!-- Eroded Unpaved Verge -->
+                  <rect y="175" width="800" height="55" fill="#A8A29E"/>
+                  <!-- Blocked Kwata Channel -->
+                  <polygon points="180,230 620,230 690,420 110,420" fill="#44403C"/>
+                  <!-- Stagnant Murky Water -->
+                  <polygon points="210,255 590,255 645,420 155,420" fill="#3F3F2C"/>
+                  <!-- Choked Pure-Water Sachets, Bottles & Debris -->
+                  <g>
+                    <rect x="230" y="275" width="44" height="26" rx="5" transform="rotate(-12 230 275)" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2"/>
+                    <rect x="295" y="290" width="48" height="28" rx="5" transform="rotate(18 295 290)" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+                    <rect x="370" y="270" width="42" height="24" rx="5" transform="rotate(-8 370 270)" fill="#BAE6FD" stroke="#0284C7" stroke-width="2"/>
+                    <rect x="440" y="295" width="52" height="28" rx="5" transform="rotate(14 440 295)" fill="#F8FAFC" stroke="#64748B" stroke-width="2"/>
+                    <rect x="515" y="278" width="45" height="25" rx="5" transform="rotate(-19 515 278)" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+                    <ellipse cx="320" cy="345" rx="34" ry="14" fill="#18181B" opacity="0.85"/>
+                    <ellipse cx="450" cy="355" rx="42" ry="16" fill="#27272A" opacity="0.85"/>
+                    <rect x="250" y="355" width="54" height="30" rx="6" transform="rotate(9 250 355)" fill="#FEF08A" stroke="#CA8A04" stroke-width="2"/>
+                    <rect x="490" y="345" width="50" height="28" rx="6" transform="rotate(-14 490 345)" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+                    <circle cx="385" cy="335" r="18" fill="#78350F"/>
+                    <circle cx="545" cy="380" r="22" fill="#78350F"/>
+                  </g>
+                </svg>
+                <span class="ba-label ba-label-left">Before: Plastic-Choked Kwata Drain</span>
+              </div>
+
+              <div class="ba-handle" id="baHandle">↔</div>
+              <input type="range" min="5" max="95" value="50" class="ba-range" id="baRange" aria-label="Before and after drainage comparison slider" oninput="updateBASlider(this.value)">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seasonal Harmattan-to-Rainy-Season Flood Prevention Calendar -->
+      <div style="margin-top:3.5rem;">
+        <span class="kicker">Year-Round Northern Climate Operations</span>
+        <h2 class="section-title" style="font-size:2rem;">Seasonal Harmattan-to-Rainy-Season Flood Prevention Calendar</h2>
+        <div class="grid-4" style="margin-top:1.5rem;">
+          <div class="card" style="background:var(--bg-earth-tint);">
+            <span class="pill-badge">Jan – Mar • Dry Harmattan</span>
+            <h3 style="margin:0.65rem 0 0.4rem;color:var(--earth);">Wind-Blown Film &amp; Sachet Capture</h3>
+            <p style="font-size:0.87rem;color:var(--text-muted);">High-velocity Harmattan winds sweep light LDPE sachets into open gutters. Hubs deploy wind-screened cages and dry-lot buyback bonuses.</p>
+          </div>
+          <div class="card" style="background:var(--bg-alabaster);">
+            <span class="pill-badge">Apr – May • Pre-Rain Blitz</span>
+            <h3 style="margin:0.65rem 0 0.4rem;color:var(--earth);">Emergency Kwata Desilting &amp; Grating</h3>
+            <p style="font-size:0.87rem;color:var(--text-muted);">Intensive ward drain clearance and installation of recycled plastic-sand cover slabs ahead of the first convective storms.</p>
+          </div>
+          <div class="card" style="background:var(--bg-alabaster);">
+            <span class="pill-badge">Jun – Sep • Peak Rains</span>
+            <h3 style="margin:0.65rem 0 0.4rem;color:var(--earth);">Outfall Guard &amp; Moisture Discipline</h3>
+            <p style="font-size:0.87rem;color:var(--text-muted);">Covered drying sheds protect baled plastics from rain moisture while rapid-response tricycle teams keep drainage outfalls clear.</p>
+          </div>
+          <div class="card" style="background:var(--bg-earth-tint);">
+            <span class="pill-badge">Oct – Dec • Post-Harvest</span>
+            <h3 style="margin:0.65rem 0 0.4rem;color:var(--earth);">Doti-Compost &amp; Farm Fencing</h3>
+            <p style="font-size:0.87rem;color:var(--text-muted);">Peak supply of cured organic compost and termite-proof HDPE fencing posts to dry-season vegetable farmers across Northern basins.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========================================================= -->
+<!-- PAGE 3: LIVE SCRAP RATES & WEIGHBRIDGE CALCULATOR         -->
+<!-- ========================================================= -->
+<main id="page-prices" class="page-view">
+  <section class="section-block">
+    <div class="container">
+      <span class="kicker" data-i18n="ratesKicker">Transparent Weighbridge Pricing</span>
+      <h2 class="section-title" data-i18n="ratesTitle">Live Naira Scrap Rates &amp; Payout Estimator</h2>
+      <p class="lead-text" data-i18n="ratesLead">Contamination, moisture, and sand reduce polymer recovery yields. Select your material grade, weight, sorting quality, and logistics mode to estimate your payout, generate a weighbridge slip, or lock the lot straight into Pickup Dispatch.</p>
+
+      <div class="grid-2" style="margin-top:2rem;align-items:start;">
+        <!-- Interactive Calculator -->
+        <div class="card" style="border:2px solid var(--earth);background:var(--bg-alabaster);">
+          <h3 style="font-size:1.3rem;color:var(--earth);margin-bottom:1rem;" data-i18n="calcHeading">Weighbridge &amp; Payout Calculator</h3>
+
+          <div class="form-group">
+            <label for="calcMaterial" data-i18n="calcLbl1">1. Select Recyclable Material Grade</label>
+            <select id="calcMaterial" onchange="recalcPayout()"></select>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="calcWeight" data-i18n="calcLbl2">2. Estimated Weight (kg)</label>
+              <input type="number" id="calcWeight" min="1" max="50000" value="150" oninput="recalcPayout()">
+            </div>
+            <div class="form-group">
+              <label for="calcQuality" data-i18n="calcLbl3">3. Sorting &amp; Moisture Condition</label>
+              <select id="calcQuality" onchange="recalcPayout()">
+                <option value="1.08" data-i18n="qualOpt1">Clean, Dry &amp; De-labeled (+8% Quality Bonus)</option>
+                <option value="1.00" selected data-i18n="qualOpt2">Standard Sorted &amp; Dry (100% Base Rate)</option>
+                <option value="0.82" data-i18n="qualOpt3">Mixed / Dusty / Damp (-18% Processing Deduction)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="calcLogistics" data-i18n="calcLbl4">4. Delivery / Collection Mode</label>
+              <select id="calcLogistics" onchange="recalcPayout()">
+                <option value="dropoff" data-i18n="logOpt1">Hub Drop-Off (Full Weighbridge Rate)</option>
+                <option value="pickup" data-i18n="logOpt2">Zone Tricycle / Truck Pickup (-₦15/kg transport)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="calcChannel" data-i18n="calcLbl5">5. Payout Channel</label>
+              <select id="calcChannel" onchange="recalcPayout()">
+                <option value="bank" data-i18n="chanOpt1">Instant Bank Transfer / Mobile Money</option>
+                <option value="ecocredit" data-i18n="chanOpt2">doti-doti Eco-Store Credit (+5% Bonus)</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="background:var(--earth);color:#FFFFFF;border-radius:var(--radius-md);padding:1.35rem;margin-top:0.5rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+              <span style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--lemon);" data-i18n="netPayoutLabel">Estimated Net Payout</span>
+              <span class="mono" id="calcEffectiveRate" style="font-size:0.82rem;color:rgba(255,255,255,0.75);">₦0 / kg</span>
+            </div>
+            <div class="mono" id="calcTotalNaira" style="font-size:2.2rem;font-weight:800;color:var(--lemon);">₦0</div>
+            <p id="calcBreakdownText" style="font-size:0.82rem;color:rgba(255,255,255,0.78);margin-top:0.4rem;"></p>
+          </div>
+
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.1rem;">
+            <button class="btn btn-lemon" style="flex:1;" onclick="openVoucherModal()" data-i18n="slipBtn">Generate Weighbridge Slip</button>
+            <button class="btn btn-earth" style="flex:1;" onclick="lockLotIntoPickup()" data-i18n="lockPickupBtn">Lock Lot &amp; Book Pickup →</button>
+          </div>
+        </div>
+
+        <!-- 12-Grade Rate Table -->
+        <div>
+          <div style="margin-bottom:0.75rem;">
+            <input type="search" id="rateSearchInput" placeholder="Filter 12 grades by code or material (e.g., PET, Sachet, Copper)..." oninput="filterRatesTable()">
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Code</th>
+                  <th>Material Grade</th>
+                  <th>Hub Base (₦/kg)</th>
+                  <th>Tonne Rate (₦/t)</th>
+                </tr>
+              </thead>
+              <tbody id="ratesTableBody"></tbody>
+            </table>
+          </div>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.65rem;">
+            * Indicative hub gate rates subject to physical moisture &amp; foreign-matter inspection on calibrated digital scales.
+          </p>
+        </div>
+      </div>
+
+      <!-- 6-Step Household & Commercial Sorting Guide -->
+      <div style="margin-top:3.5rem;">
+        <span class="kicker">Quality &amp; Safety Standards</span>
+        <h2 class="section-title" style="font-size:2rem;">Household &amp; Commercial Sorting Protocol</h2>
+        <div class="grid-2" style="margin-top:1.5rem;">
+          <div class="card" style="border-left:5px solid var(--lemon-deep);">
+            <span class="pill-badge">Accepted &amp; High-Yield Preparation</span>
+            <h3 style="margin:0.65rem 0;color:var(--earth);">How to Earn the +8% Clean &amp; Dry Bonus</h3>
+            <ul style="padding-left:1.2rem;display:grid;gap:0.5rem;font-size:0.9rem;color:var(--text-main);">
+              <li><strong>Empty &amp; Shake Dry:</strong> Drain residual water from sachets and bottles; shake out Harmattan sand before bagging.</li>
+              <li><strong>De-Label &amp; Separate Caps:</strong> Strip shrink-sleeve PVC labels from clear PET bottles so flakes stay 99%+ pure.</li>
+              <li><strong>Keep Polymers Separated:</strong> Bag clear PET, HDPE jerrycans, LDPE sachets, and PP woven sacks in distinct sacks.</li>
+              <li><strong>Store Under Cover:</strong> Keep cardboard cartons and baled plastics elevated off damp soil.</li>
+            </ul>
+          </div>
+          <div class="card" style="border-left:5px solid #DC2626;background:#FEF2F2;">
+            <span class="pill-danger">Prohibited / Hazardous Handling Rules</span>
+            <h3 style="margin:0.65rem 0;color:#7F1D1D;">Items Excluded from Standard Plastic Sacks</h3>
+            <ul style="padding-left:1.2rem;display:grid;gap:0.5rem;font-size:0.9rem;color:#7F1D1D;">
+              <li><strong>Medical &amp; Sharps Waste:</strong> Syringes, IV bags, and clinic dressings must never be mixed into household recyclables.</li>
+              <li><strong>Wet Food &amp; Diaper Waste:</strong> Organic sludge contaminates entire plastic bales and triggers automatic rejection.</li>
+              <li><strong>Leaking Lead-Acid Batteries:</strong> Transport upright in acid-resistant trays; never crack open casings on bare ground.</li>
+              <li><strong>Pressurized Aerosol Cans &amp; Chemical Drums:</strong> Must be declared separately for specialized hazardous handling.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========================================================= -->
+<!-- PAGE 4: ECO-STORE, 2026 CORPORATE EPR & B2B REVENUE HUB   -->
+<!-- ========================================================= -->
+<main id="page-store-epr" class="page-view">
+  <section class="section-block">
+    <div class="container">
+      <span class="kicker" data-i18n="storeKicker">Commercial &amp; Industrial Revenue Engine</span>
+      <h2 class="section-title" data-i18n="storeTitle">Eco-Store Products, Corporate 2026 EPR &amp; Clean Feedstock</h2>
+      <p class="lead-text" data-i18n="storeLead">Order finished recycled construction products with automatic bulk discounts, run a 2026 NESREA Plastic Waste Control compliance self-audit, or configure a Corporate Extended Producer Responsibility (EPR) recovery package.</p>
+
+      <!-- Sub-navigation pills -->
+      <div class="city-tabs" style="margin-top:1.5rem;">
+        <button class="city-tab active" id="revTab-store" onclick="switchRevTab('store')" data-i18n="revTab1">1. Recycled Eco-Store Catalog (8 Products)</button>
+        <button class="city-tab" id="revTab-epr" onclick="switchRevTab('epr')" data-i18n="revTab2">2. Corporate 2026 EPR &amp; NESREA Checker</button>
+        <button class="city-tab" id="revTab-b2b" onclick="switchRevTab('b2b')" data-i18n="revTab3">3. B2B Feedstock &amp; Facility Audits</button>
+      </div>
+
+      <!-- TAB 1: ECO-STORE -->
+      <div id="revPanel-store" class="grid-3" style="margin-top:1.5rem;"></div>
+
+      <!-- TAB 2: CORPORATE 2026 EPR & NESREA READINESS CHECKER -->
+      <div id="revPanel-epr" style="display:none;margin-top:1.5rem;">
+        <div class="grid-2" style="align-items:start;">
+          <div class="card" style="background:var(--bg-alabaster);border:2px solid var(--earth);">
+            <span class="pill-badge">Nigeria Plastic Waste Control Regulations, 2026</span>
+            <h3 style="font-size:1.4rem;color:var(--earth);margin:0.65rem 0;" data-i18n="eprCfgTitle">Corporate EPR &amp; Recovery Package Configurator</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1.1rem;" data-i18n="eprCfgDesc">
+              Producers, bottlers, and importers placing packaged goods on the Northern Nigerian market require verifiable collection, sorting, and batch documentation.
+            </p>
+
+            <div class="form-group">
+              <label for="eprCompany" data-i18n="eprLblCo">Company / Brand Name</label>
+              <input type="text" id="eprCompany" placeholder="e.g., Savannah Beverages Ltd" oninput="recalcEPR()">
+            </div>
+
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="eprTonnes" data-i18n="eprLblTon">Monthly Recovery Target (Tonnes)</label>
+                <input type="number" id="eprTonnes" min="1" max="500" value="15" oninput="recalcEPR()">
+              </div>
+              <div class="form-group">
+                <label for="eprTier" data-i18n="eprLblTier">Compliance &amp; Audit Tier</label>
+                <select id="eprTier" onchange="recalcEPR()">
+                  <option value="58000">Standard Collection &amp; Batch Log (₦58,000/t)</option>
+                  <option value="82000" selected>Full EPR Audit + Drainage Ward Sponsorship (₦82,000/t)</option>
+                  <option value="110000">Closed-Loop Food-Grade PET Segregation (₦110,000/t)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="eprCorridors" data-i18n="eprLblCor">Target Northern Corridors</label>
+              <input type="text" id="eprCorridors" value="Kano, Kaduna & Abuja FCT" oninput="recalcEPR()">
+            </div>
+
+            <div style="background:var(--earth);color:#fff;padding:1.25rem;border-radius:var(--radius-md);margin-bottom:1rem;">
+              <small style="color:var(--lemon);font-weight:700;text-transform:uppercase;" data-i18n="eprRetLabel">Estimated Monthly Retainer</small>
+              <div class="mono" id="eprMonthlyCost" style="font-size:1.9rem;font-weight:800;color:#fff;margin:0.2rem 0;">₦1,230,000 / month</div>
+              <span style="font-size:0.8rem;color:rgba(255,255,255,0.75);">Includes digital weighbridge manifests, GPS ward logs, and quarterly recovery dossiers.</span>
+            </div>
+
+            <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+              <button class="btn btn-lemon" style="flex:1;" onclick="submitEPRProposal()">Request EPR Proposal (Email)</button>
+              <button class="btn btn-whatsapp" style="flex:1;" onclick="shareEPRWhatsApp()">Share via WhatsApp</button>
+            </div>
+          </div>
+
+          <!-- Live Sample EPR Recovery Manifest Preview -->
+          <div class="card" style="border:2px dashed var(--earth);">
+            <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border-subtle);padding-bottom:0.85rem;">
+              <div>
+                <span class="kicker" style="margin:0;">Live Sample Compliance Output</span>
+                <h3 style="font-size:1.2rem;color:var(--earth);">2026 EPR Monthly Recovery Manifest</h3>
+              </div>
+              <span class="mono" style="font-size:0.78rem;color:var(--lemon-deep);font-weight:700;">AUDIT-READY</span>
+            </div>
+            <div style="margin-top:1rem;font-size:0.88rem;display:grid;gap:0.65rem;" id="eprManifestPreview"></div>
+            <div style="margin-top:1.1rem;padding-top:1rem;border-top:1px solid var(--border-subtle);font-size:0.84rem;color:var(--text-muted);">
+              <strong>Included Deliverables:</strong>
+              <ul style="padding-left:1.1rem;margin-top:0.35rem;display:grid;gap:0.35rem;">
+                <li>Calibrated inbound &amp; outbound weighbridge tickets segmented by resin (PET, LDPE, HDPE, PP).</li>
+                <li>Collector inclusion traceability confirming PPE-equipped aggregation hubs.</li>
+                <li>Ward-level drainage interception logs supporting 2026 plastic waste compliance filings.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2026 NESREA & Plastic Waste Control Compliance Readiness Checker -->
+        <div class="card" style="margin-top:2rem;border:2px solid var(--earth);background:#FFFFFF;">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.25rem;">
+            <div>
+              <span class="pill-badge">2026 Regulatory Self-Audit Tool</span>
+              <h3 style="font-size:1.45rem;color:var(--earth);margin-top:0.4rem;">2026 NESREA &amp; Plastic Waste Control Compliance Readiness Checker</h3>
+              <p style="font-size:0.9rem;color:var(--text-muted);">Verify your organization's alignment with Nigeria's 2026 Plastic Waste Control Regulations (30% rPET mandate, PRO registration, 10m perimeter cleanliness, and effluent treatment).</p>
+            </div>
+            <div style="background:var(--earth);color:var(--lemon);padding:0.85rem 1.35rem;border-radius:var(--radius-md);text-align:center;">
+              <small style="display:block;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#fff;">Readiness Score</small>
+              <strong class="mono" id="nesreaScoreVal" style="font-size:1.85rem;">50%</strong>
+            </div>
+          </div>
+
+          <div class="grid-2" style="align-items:start;">
+            <div style="display:flex;flex-direction:column;gap:0.75rem;">
+              <div class="form-group" style="margin-bottom:0.25rem;">
+                <label for="nesreaEntityType">Select Organization Category</label>
+                <select id="nesreaEntityType" onchange="recalcNESREA()">
+                  <option value="producer">Beverage Bottler / Pure-Water Producer / FMCG Brand</option>
+                  <option value="premises">Commercial Premises / Market / Hotel / Campus / Estate</option>
+                  <option value="recycler">Plastic Recycler / Washing &amp; Pelletizing Plant</option>
+                </select>
+              </div>
+
+              <label style="display:flex;align-items:flex-start;gap:0.65rem;padding:0.75rem;border:1px solid var(--border-subtle);border-radius:var(--radius-sm);cursor:pointer;background:var(--bg-alabaster);">
+                <input type="checkbox" id="chkProReg" checked style="width:auto;margin-top:0.25rem;" onchange="recalcNESREA()">
+                <span style="font-size:0.88rem;"><strong>1. Active PRO / NESREA EPR Registration:</strong> Registered with an accredited Producer Responsibility Organization with documented Northern recovery targets.</span>
+              </label>
+
+              <label style="display:flex;align-items:flex-start;gap:0.65rem;padding:0.75rem;border:1px solid var(--border-subtle);border-radius:var(--radius-sm);cursor:pointer;background:var(--bg-alabaster);">
+                <input type="checkbox" id="chkRpet30" style="width:auto;margin-top:0.25rem;" onchange="recalcNESREA()">
+                <span style="font-size:0.88rem;"><strong>2. 30% Recycled PET (rPET) / Post-Consumer Resin Content:</strong> Packaging or procurement meets the 2026 30% recycled content benchmark (or offset via doti-doti recovery credits).</span>
+              </label>
+
+              <label style="display:flex;align-items:flex-start;gap:0.65rem;padding:0.75rem;border:1px solid var(--border-subtle);border-radius:var(--radius-sm);cursor:pointer;background:var(--bg-alabaster);">
+                <input type="checkbox" id="chkPerimeter10m" checked style="width:auto;margin-top:0.25rem;" onchange="recalcNESREA()">
+                <span style="font-size:0.88rem;"><strong>3. 10-Meter Perimeter Litter-Free &amp; Color-Coded Bins:</strong> Segregated receptacles installed on-site with daily clearance of the surrounding 10-meter frontage and storm drains.</span>
+              </label>
+
+              <label style="display:flex;align-items:flex-start;gap:0.65rem;padding:0.75rem;border:1px solid var(--border-subtle);border-radius:var(--radius-sm);cursor:pointer;background:var(--bg-alabaster);">
+                <input type="checkbox" id="chkEffluent" style="width:auto;margin-top:0.25rem;" onchange="recalcNESREA()">
+                <span style="font-size:0.88rem;"><strong>4. Closed-Loop Wash-Water &amp; Quarterly Batch Audit:</strong> Effluent settling traps and calibrated digital weighbridge tickets archived for regulatory inspection.</span>
+              </label>
+            </div>
+
+            <div style="background:var(--bg-earth-tint);border-radius:var(--radius-md);padding:1.35rem;border:1.5px solid var(--border-strong);">
+              <h4 style="font-size:1.05rem;color:var(--earth);margin-bottom:0.6rem;">Automated Compliance Gap &amp; Action Plan</h4>
+              <div id="nesreaGapSummary" style="font-size:0.88rem;color:var(--text-main);display:grid;gap:0.55rem;margin-bottom:1.1rem;"></div>
+              <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+                <button class="btn btn-earth" style="flex:1;" onclick="exportNESREAPlan('email')">Email Action Plan</button>
+                <button class="btn btn-whatsapp" style="flex:1;" onclick="exportNESREAPlan('whatsapp')">Send via WhatsApp</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: B2B FEEDSTOCK & FACILITY AUDITS -->
+      <div id="revPanel-b2b" style="display:none;margin-top:1.5rem;">
+        <div class="grid-2">
+          <div class="card">
+            <span class="pill-badge">Industrial Offtake</span>
+            <h3 style="margin:0.65rem 0;color:var(--earth);">B2B Clean Polymer Feedstock Supply</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1rem;">Consistent, low-moisture baled bottles and hot-washed flakes for plastics manufacturers, strapping extruders, and polyester staple fibre plants.</p>
+            <div class="form-group">
+              <label for="b2bGrade">Required Resin &amp; Format</label>
+              <select id="b2bGrade">
+                <option>Hot-Washed Clear PET Flakes (99% purity, &lt;1% moisture)</option>
+                <option>Baled Sorted Clear/Blue PET Bottles (250kg bales)</option>
+                <option>Shredded &amp; Washed HDPE Blow-Molding Regrind</option>
+                <option>Densified LDPE Pure-Water Sachet Agglomerate</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="b2bVolume">Monthly Tonnage Required (Tonnes)</label>
+              <input type="number" id="b2bVolume" value="20" min="2">
+            </div>
+            <div class="form-group">
+              <label for="b2bBuyerEmail">Buyer Contact / Factory Location</label>
+              <input type="text" id="b2bBuyerEmail" placeholder="e.g., Sharada Industrial Estate, Kano — buyer@factory.ng">
+            </div>
+            <button class="btn btn-earth" style="width:100%;" onclick="sendInquiryEmail('B2B Feedstock Supply Quote', document.getElementById('b2bGrade').value + ' | Volume: ' + document.getElementById('b2bVolume').value + ' tonnes/mo | Buyer: ' + document.getElementById('b2bBuyerEmail').value)">Request Feedstock Sample &amp; Offtake Quote</button>
+          </div>
+
+          <div class="card" style="background:var(--bg-earth-tint);">
+            <span class="pill-badge">Institutional Retainers</span>
+            <h3 style="margin:0.65rem 0;color:var(--earth);">Commercial &amp; Campus Segregation Audits</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1rem;">Turnkey color-coded bin deployment, janitorial sorting training, and scheduled clearance for hotels, malls, hospitals, markets, and universities.</p>
+            <div class="form-group">
+              <label for="auditOrg">Facility Name &amp; City</label>
+              <input type="text" id="auditOrg" placeholder="e.g., Ahmadu Bello Teaching Hospital / Zaria Campus">
+            </div>
+            <div class="form-group">
+              <label for="auditPoints">Estimated Collection Points / Bins</label>
+              <select id="auditPoints">
+                <option>Starter (10–25 color-coded bins + weekly sweep)</option>
+                <option>Commercial Complex (25–75 bins + twice-weekly sweep)</option>
+                <option>Large Campus / Market (75+ bins + on-site sorting cage)</option>
+              </select>
+            </div>
+            <button class="btn btn-lemon" style="width:100%;" onclick="sendInquiryEmail('Facility Segregation Audit Request', 'Facility: ' + document.getElementById('auditOrg').value + ' | Scale: ' + document.getElementById('auditPoints').value)">Book On-Site Waste Audit</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========================================================= -->
+<!-- PAGE 5: MICRO-HUB FRANCHISE & MARGIN PROTECTION SIMULATOR -->
+<!-- ========================================================= -->
+<main id="page-franchise" class="page-view">
+  <section class="section-block">
+    <div class="container">
+      <span class="kicker">Asset-Light Expansion &amp; Unit Economics</span>
+      <h2 class="section-title">Micro-Hub Franchise &amp; Margin Protection Simulator</h2>
+      <p class="lead-text">Scale collection across dense Northern markets and residential wards without buying heavy trucks for every street. Model daily intake, sorting spread, moisture/sand shrinkage deductions, and hub operating expenses.</p>
+
+      <div class="grid-2" style="margin-top:2rem;align-items:start;">
+        <div class="card" style="border:2px solid var(--earth);background:var(--bg-alabaster);">
+          <h3 style="font-size:1.3rem;color:var(--earth);margin-bottom:1rem;">Interactive Micro-Hub Monthly P&amp;L Estimator</h3>
+
+          <div class="form-group">
+            <label for="hubDailyKg">Daily Sorted Intake Volume: <strong class="mono" id="hubDailyKgVal">650 kg / day</strong></label>
+            <input type="range" id="hubDailyKg" min="200" max="3000" step="50" value="650" oninput="recalcHubROI()">
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="hubSpread">Sorting &amp; Baling Gross Margin (₦/kg)</label>
+              <input type="number" id="hubSpread" value="85" min="30" max="250" oninput="recalcHubROI()">
+            </div>
+            <div class="form-group">
+              <label for="hubShrinkage">Moisture / Sand Shrinkage (%)</label>
+              <input type="number" id="hubShrinkage" value="4" min="0" max="20" oninput="recalcHubROI()">
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="hubStaffCost">Monthly Sorters &amp; Scale Attendant (₦)</label>
+              <input type="number" id="hubStaffCost" value="240000" min="80000" step="10000" oninput="recalcHubROI()">
+            </div>
+            <div class="form-group">
+              <label for="hubLogisticsCost">Monthly Yard Rent, Baling &amp; Keke Fuel (₦)</label>
+              <input type="number" id="hubLogisticsCost" value="180000" min="50000" step="10000" oninput="recalcHubROI()">
+            </div>
+          </div>
+
+          <div style="background:var(--earth);color:#fff;border-radius:var(--radius-md);padding:1.35rem;margin-top:0.5rem;">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+              <div>
+                <small style="color:var(--lemon);text-transform:uppercase;font-weight:700;">Monthly Net Tonnage</small>
+                <div class="mono" id="hubMonthlyTonnes" style="font-size:1.45rem;font-weight:800;">16.22 t</div>
+              </div>
+              <div>
+                <small style="color:var(--lemon);text-transform:uppercase;font-weight:700;">Est. Monthly Net Operating Surplus</small>
+                <div class="mono" id="hubNetProfit" style="font-size:1.45rem;font-weight:800;color:var(--lemon);">₦958,700</div>
+              </div>
+            </div>
+            <p style="font-size:0.79rem;color:rgba(255,255,255,0.75);margin-top:0.65rem;">
+              * Modeled across 26 operating days/month. Actual results depend on local bale moisture discipline and transport routing.
+            </p>
+          </div>
+
+          <button class="btn btn-lemon" style="width:100%;margin-top:1rem;" onclick="sendInquiryEmail('Micro-Hub Franchise Application', 'Target Daily Intake: ' + document.getElementById('hubDailyKg').value + ' kg/day | Est. Monthly Surplus: ' + document.getElementById('hubNetProfit').textContent)">Apply to Operate a Neighborhood Micro-Hub</button>
+        </div>
+
+        <!-- 4 Margin Protection Guardrails -->
+        <div style="display:flex;flex-direction:column;gap:1rem;">
+          <div class="card">
+            <span class="pill-badge">Guardrail 01 • Contamination Control</span>
+            <h3 style="margin:0.5rem 0 0.35rem;color:var(--earth);">Moisture &amp; Sand Deduction Discipline</h3>
+            <p style="font-size:0.89rem;color:var(--text-muted);">Wet pure-water sachets and Harmattan sand trapped inside unshaken bags erode extrusion margins. Every hub enforces dry-lot inspection and an automatic 18% deduction on damp/mixed sacks.</p>
+          </div>
+          <div class="card">
+            <span class="pill-badge">Guardrail 02 • Route Density</span>
+            <h3 style="margin:0.5rem 0 0.35rem;color:var(--earth);">Zone-Batched Tricycle &amp; Truck Dispatch</h3>
+            <p style="font-size:0.89rem;color:var(--text-muted);">Hub pickups are scheduled by ward cluster with minimum load thresholds so diesel and petrol costs never exceed ₦15/kg on short-haul feeder routes.</p>
+          </div>
+          <div class="card">
+            <span class="pill-badge">Guardrail 03 • Value-Add Conversion</span>
+            <h3 style="margin:0.5rem 0 0.35rem;color:var(--earth);">Flaking &amp; Paver Casting Over Raw Resale</h3>
+            <p style="font-size:0.89rem;color:var(--text-muted);">Low-grade LDPE carrier bags have modest raw scrap prices, so doti-doti channels them directly into high-margin plastic-sand interlocking pavers and drainage covers.</p>
+          </div>
+          <div class="card">
+            <span class="pill-badge">Guardrail 04 • Regulatory &amp; Effluent Compliance</span>
+            <h3 style="margin:0.5rem 0 0.35rem;color:var(--earth);">Closed-Loop Wash-Water Settling Tanks</h3>
+            <p style="font-size:0.89rem;color:var(--text-muted);">Washing stations filter and recirculate wash water through sediment traps to meet state environmental standards and avoid regulatory fines.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Tier Micro-Hub Franchise Package Comparison -->
+      <div style="margin-top:3.5rem;">
+        <span class="kicker">Turnkey Franchise Tiers</span>
+        <h2 class="section-title" style="font-size:2rem;">Choose Your Micro-Hub Deployment Tier</h2>
+        <div class="grid-3" style="margin-top:1.5rem;">
+          <div class="card">
+            <span class="pill-badge">Tier 01 • Ward Starter</span>
+            <h3 style="margin:0.65rem 0;color:var(--earth);">Ward Aggregation Cage</h3>
+            <div class="mono" style="font-size:1.35rem;font-weight:800;color:var(--lemon-deep);margin-bottom:0.75rem;">250 – 500 kg/day</div>
+            <ul style="padding-left:1.1rem;font-size:0.88rem;color:var(--text-muted);display:grid;gap:0.45rem;margin-bottom:1.25rem;">
+              <li>Lockable steel mesh ward sorting cage + shaded roof</li>
+              <li>Calibrated 200kg digital hanging scale &amp; PPE kit</li>
+              <li>50 heavy-duty sorting sacks + Hausa/English rate board</li>
+              <li>Guaranteed twice-weekly doti-doti truck evacuation</li>
+            </ul>
+            <button class="btn btn-outline" style="width:100%;" onclick="sendInquiryEmail('Tier 01 Ward Starter Cage Inquiry', 'Interested in Tier 01 Ward Aggregation Cage franchise.')">Request Tier 01 Spec Sheet</button>
+          </div>
+
+          <div class="card" style="border:2px solid var(--earth);background:var(--bg-alabaster);">
+            <span class="pill-badge">Tier 02 • Most Popular</span>
+            <h3 style="margin:0.65rem 0;color:var(--earth);">Neighborhood Micro-Hub</h3>
+            <div class="mono" style="font-size:1.35rem;font-weight:800;color:var(--earth);margin-bottom:0.75rem;">650 – 1,500 kg/day</div>
+            <ul style="padding-left:1.1rem;font-size:0.88rem;color:var(--text-main);display:grid;gap:0.45rem;margin-bottom:1.25rem;">
+              <li>500kg digital platform weighbridge + manual vertical baler</li>
+              <li>1 dedicated cargo tricycle (Keke) for ward sweeps</li>
+              <li>Digital weighbridge slip &amp; EPR batch tracking app access</li>
+              <li>Working-capital float facility for daily collector payouts</li>
+            </ul>
+            <button class="btn btn-lemon" style="width:100%;" onclick="sendInquiryEmail('Tier 02 Neighborhood Micro-Hub Inquiry', 'Interested in Tier 02 Neighborhood Micro-Hub franchise.')">Apply for Tier 02 Micro-Hub</button>
+          </div>
+
+          <div class="card">
+            <span class="pill-badge">Tier 03 • Industrial</span>
+            <h3 style="margin:0.65rem 0;color:var(--earth);">Regional Baling &amp; Paver Yard</h3>
+            <div class="mono" style="font-size:1.35rem;font-weight:800;color:var(--lemon-deep);margin-bottom:0.75rem;">2,000 – 5,000 kg/day</div>
+            <ul style="padding-left:1.1rem;font-size:0.88rem;color:var(--text-muted);display:grid;gap:0.45rem;margin-bottom:1.25rem;">
+              <li>Hydraulic baling press + high-speed plastic granulator</li>
+              <li>Closed-loop wash tank + plastic-sand paver casting moulds</li>
+              <li>Direct factory offtake &amp; Corporate EPR allocation</li>
+              <li>Full technical engineering &amp; quality-control training</li>
+            </ul>
+            <button class="btn btn-earth" style="width:100%;" onclick="sendInquiryEmail('Tier 03 Regional Depot Inquiry', 'Interested in Tier 03 Regional Baling & Paver Yard partnership.')">Request Tier 03 JV Brief</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========================================================= -->
+<!-- PAGE 6: FIELD GALLERY & OPERATIONS ARCHIVE                -->
+<!-- ========================================================= -->
+<main id="page-gallery" class="page-view">
+  <section class="section-block">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem;">
+        <div>
+          <span class="kicker" data-i18n="galKicker">Visual Field Documentation &amp; Print Signage</span>
+          <h2 class="section-title" data-i18n="galTitle">doti-doti Field Operations &amp; Circular Gallery</h2>
+          <p class="lead-text" data-i18n="galLead">Filter across collection sweeps, sorting &amp; baling floors, drainage recovery works, and finished recycled construction products—or generate printable A4 Hausa/English bin posters.</p>
+        </div>
+        <button class="btn btn-lemon" onclick="openPosterGeneratorModal()" data-i18n="openPosterBtn">Print A4 Hausa/English Bin Poster</button>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;margin:1.75rem 0;">
+        <div class="city-tabs" style="margin:0;" id="galleryFilters">
+          <button class="city-tab active" onclick="filterGallery('all', this)">All Operations (9)</button>
+          <button class="city-tab" onclick="filterGallery('collection', this)">Collection &amp; Sorting</button>
+          <button class="city-tab" onclick="filterGallery('drainage', this)">Drainage &amp; Kwata</button>
+          <button class="city-tab" onclick="filterGallery('products', this)">Recycled Eco-Products</button>
+          <button class="city-tab" onclick="filterGallery('compost', this)">Organic &amp; Soil Recovery</button>
+        </div>
+        <input type="search" id="gallerySearch" placeholder="Search captions or materials..." style="max-width:280px;" oninput="renderGallery()">
+      </div>
+
+      <div class="grid-3" id="galleryGrid"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ========================================================= -->
+<!-- PAGE 7: NORTHERN WASTE & RECYCLING MASTERY QUIZ           -->
+<!-- ========================================================= -->
+<main id="page-quiz" class="page-view">
+  <section class="section-block">
+    <div class="container" style="max-width:860px;">
+      <span class="kicker" data-i18n="quizKicker">Civic &amp; Technical Education</span>
+      <h2 class="section-title" data-i18n="quizTitle">Northern Nigeria Waste &amp; Circular Economy Quiz</h2>
+      <p class="lead-text" data-i18n="quizLead">Test your practical knowledge of polymer sorting, drainage flood prevention, soil composting, and Nigeria's 2026 plastic waste rules. Score 7/10 or higher to unlock a personalized doti-doti Circular Champion Certificate.</p>
+
+      <div class="card" style="margin-top:2rem;border:2px solid var(--earth);background:var(--bg-alabaster);" id="quizContainer"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ========================================================= -->
+<!-- PAGE 8: PICKUP DISPATCH, WARD HUB DIRECTORY & CONTACT     -->
+<!-- ========================================================= -->
+<main id="page-pickup" class="page-view">
+  <section class="section-block">
+    <div class="container">
+      <span class="kicker" data-i18n="pickupKicker">Dispatch, Ward Drop-Offs &amp; Partner Onboarding</span>
+      <h2 class="section-title" data-i18n="pickupTitle">Schedule a Pickup, Locate a Ward Hub, or Join as a Collector</h2>
+      <p class="lead-text" data-i18n="pickupLead">Every dispatch request generates an instant tracking code saved in your browser and prepares a direct dispatch brief to hephzibahvictor29@gmail.com.</p>
+
+      <div class="grid-2" style="margin-top:2rem;align-items:start;">
+        <!-- Pickup Booking Form -->
+        <div class="card" style="border:2px solid var(--earth);">
+          <h3 style="font-size:1.3rem;color:var(--earth);margin-bottom:1rem;" data-i18n="pkFormTitle">Book Scrap / Recyclable Collection</h3>
+          <form onsubmit="submitPickup(event)">
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="pkName" data-i18n="pkLblName">Full Name / Business Name</label>
+                <input type="text" id="pkName" required placeholder="e.g., Musa Abdullahi / Sabon Gari Depot">
+              </div>
+              <div class="form-group">
+                <label for="pkPhone" data-i18n="pkLblPhone">Phone / WhatsApp Number</label>
+                <input type="tel" id="pkPhone" required placeholder="e.g., 0803 000 0000">
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="pkCity" data-i18n="pkLblCity">Northern Hub City</label>
+                <select id="pkCity">
+                  <option>Kano (Fagge / Sabon Gari / Sharada / Tarauni)</option>
+                  <option>Kaduna (Tudun Wada / Kakuri / Barnawa / Sabo)</option>
+                  <option>Abuja FCT (Kubwa / Nyanya / Gwarinpa / Idu)</option>
+                  <option>Sokoto (Arkilla / Mabera / Central Market)</option>
+                  <option>Zaria (Samaru / Sabon Gari / Tudun Wada)</option>
+                  <option>Bauchi (Wunti / Yelwa / Fadaman Mada)</option>
+                  <option>Maiduguri (Bulumkutu / Gwange / Monday Market)</option>
+                  <option>Yola / Jimeta (Market &amp; Karewa Corridor)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="pkWeight" data-i18n="pkLblWeight">Estimated Weight (kg)</label>
+                <input type="number" id="pkWeight" min="15" value="150" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="pkMaterials" data-i18n="pkLblMat">Primary Materials in Lot</label>
+              <input type="text" id="pkMaterials" required value="Sorted PET bottles &amp; baled pure-water sachets">
+            </div>
+            <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+              <button type="submit" class="btn btn-lemon" style="flex:1;" data-i18n="pkSubmitBtn">Confirm Dispatch &amp; Generate ID</button>
+              <button type="button" class="btn btn-whatsapp" style="flex:1;" onclick="sendPickupWhatsApp()" data-i18n="pkWhatsAppBtn">Send via WhatsApp</button>
+            </div>
+          </form>
+
+          <!-- Persistent Dispatch Tracker & CSV Operations Export -->
+          <div style="margin-top:1.75rem;padding-top:1.25rem;border-top:1px solid var(--border-subtle);">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.65rem;">
+              <h4 style="font-size:0.95rem;color:var(--earth);" data-i18n="pkRecentTitle">Your Recent Dispatch Tickets</h4>
+              <button class="btn btn-outline" style="padding:0.32rem 0.75rem;font-size:0.75rem;" onclick="exportDispatchesCSV()" data-i18n="exportCsvBtn">Export CSV</button>
+            </div>
+            <div id="dispatchHistoryList" style="display:flex;flex-direction:column;gap:0.6rem;"></div>
+          </div>
+        </div>
+
+        <!-- Collector Registration & Direct Contact -->
+        <div style="display:flex;flex-direction:column;gap:1.5rem;">
+          <div class="card" style="background:var(--bg-alabaster);">
+            <span class="pill-badge" data-i18n="colBadge">Mai Bola &amp; Youth Hub Network</span>
+            <h3 style="margin:0.6rem 0;color:var(--earth);" data-i18n="colTitle">Register as an Affiliated Collector or Micro-Hub</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1rem;" data-i18n="colDesc">
+              We equip registered independent collectors (Mai Bola) and neighborhood aggregators with heavy-duty sorting sacks, protective gloves, calibrated hanging scales, and guaranteed daily buyback prices.
+            </p>
+            <div class="form-group">
+              <label for="colName" data-i18n="colLblName">Collector / Group Leader Name</label>
+              <input type="text" id="colName" placeholder="Full name">
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="colWard" data-i18n="colLblWard">Ward &amp; City</label>
+                <input type="text" id="colWard" placeholder="e.g., Kurna Asabe, Kano">
+              </div>
+              <div class="form-group">
+                <label for="colPhone" data-i18n="colLblPhone">Phone Number</label>
+                <input type="tel" id="colPhone" placeholder="080...">
+              </div>
+            </div>
+            <button class="btn btn-earth" style="width:100%;" onclick="sendInquiryEmail('Collector & Micro-Hub Onboarding', 'Name: ' + document.getElementById('colName').value + ' | Ward/City: ' + document.getElementById('colWard').value + ' | Phone: ' + document.getElementById('colPhone').value)" data-i18n="colSubmitBtn">Submit Collector Enrollment</button>
+          </div>
+
+          <div class="card" style="background:var(--earth);color:#fff;">
+            <span class="kicker">Direct Partnership &amp; Investor Desk</span>
+            <h3 style="font-size:1.3rem;margin-bottom:0.5rem;">Write Directly to doti-doti Operations</h3>
+            <p style="font-size:0.88rem;color:rgba(255,255,255,0.8);margin-bottom:1rem;">
+              For municipal drainage contracts, NGO partnerships, bulk Eco-Store orders, or regional hub expansion:
+            </p>
+            <div class="mono" style="background:rgba(255,255,255,0.08);padding:0.85rem 1rem;border-radius:var(--radius-sm);color:var(--lemon);margin-bottom:1rem;word-break:break-all;">
+              hephzibahvictor29@gmail.com
+            </div>
+            <a class="btn btn-lemon" style="width:100%;" href="mailto:hephzibahvictor29@gmail.com?subject=doti-doti%20Partnership%20%26%20Operations%20Inquiry">Compose Direct Email</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Local Ward Aggregation Hubs & Drop-Off Schedules Directory -->
+      <div style="margin-top:3rem;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:1.25rem;">
+          <div>
+            <span class="kicker">Local Aggregation Network</span>
+            <h3 style="font-size:1.65rem;color:var(--earth);">Northern Ward Drop-Off Cages &amp; Keke Sweep Schedules</h3>
+          </div>
+          <select id="hubCityFilter" style="max-width:250px;" onchange="renderHubDirectory()">
+            <option value="all">All 8 Northern Cities (13 Hubs)</option>
+            <option value="Kano">Kano</option>
+            <option value="Kaduna">Kaduna</option>
+            <option value="Abuja FCT">Abuja FCT</option>
+            <option value="Sokoto">Sokoto</option>
+            <option value="Zaria">Zaria</option>
+            <option value="Bauchi">Bauchi</option>
+            <option value="Maiduguri">Maiduguri</option>
+            <option value="Yola / Jimeta">Yola / Jimeta</option>
+          </select>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>City</th>
+                <th>Ward Aggregation Hub / Drop-Off Point</th>
+                <th>Operating Window &amp; Keke Sweep</th>
+                <th>Accepted Streams &amp; Equipment</th>
+              </tr>
+            </thead>
+            <tbody id="hubDirectoryBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-logo" onclick="navigateTo('home')" style="color:#fff;">
+          <div class="brand-mark">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+              <path d="M14 3.5C19.799 3.5 24.5 8.20101 24.5 14C24.5 16.58 23.569 18.943 22.024 20.772" stroke="#A3E635" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M22 16.5V21.2H17.3" stroke="#A3E635" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M14 24.5C8.20101 24.5 3.5 19.799 3.5 14C3.5 11.42 4.431 9.057 5.976 7.228" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M6 11.5V6.8H10.7" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="14" cy="14" r="3.2" fill="#A3E635"/>
+            </svg>
+          </div>
+          <div class="brand-wordmark">
+            <strong style="color:#fff;">doti-doti</strong>
+            <span>Northern Circular Grid</span>
+          </div>
+        </div>
+        <p style="font-size:0.88rem;margin-top:1rem;max-width:36ch;">
+          Comprehensive recycling, storm-drainage protection, recycled eco-manufacturing, micro-hub franchising, and 2026 EPR compliance across Northern Nigeria.
+        </p>
+      </div>
+
+      <div>
+        <strong style="color:#fff;font-size:0.9rem;">Platform Pages</strong>
+        <ul class="footer-links">
+          <li><button onclick="navigateTo('home')">Home &amp; Spotlight</button></li>
+          <li><button onclick="navigateTo('north-crisis')">Northern City Diagnostics</button></li>
+          <li><button onclick="navigateTo('prices')">Scrap Rates &amp; Calculator</button></li>
+          <li><button onclick="navigateTo('store-epr')">Eco-Store &amp; 2026 EPR</button></li>
+        </ul>
+      </div>
+
+      <div>
+        <strong style="color:#fff;font-size:0.9rem;">Growth &amp; Community</strong>
+        <ul class="footer-links">
+          <li><button onclick="navigateTo('franchise')">Micro-Hubs &amp; Margins</button></li>
+          <li><button onclick="navigateTo('gallery')">Field Operations Gallery</button></li>
+          <li><button onclick="navigateTo('quiz')">Waste &amp; Recycling Quiz</button></li>
+          <li><button onclick="navigateTo('pickup')">Book Pickup &amp; Hubs</button></li>
+        </ul>
+      </div>
+
+      <div>
+        <strong style="color:#fff;font-size:0.9rem;">Operations &amp; Inquiries</strong>
+        <ul class="footer-links">
+          <li><a href="mailto:hephzibahvictor29@gmail.com">hephzibahvictor29@gmail.com</a></li>
+          <li><span>Corridors: Kano • Kaduna • Abuja FCT • Sokoto • Zaria • Bauchi • Maiduguri • Yola</span></li>
+        </ul>
+      </div>
+    </div>
+    <div style="padding-top:1.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:0.8rem;color:rgba(255,255,255,0.6);">
+      <span>© 2026 doti-doti Circular Recovery &amp; Eco-Manufacturing. All rights reserved.</span>
+      <span>Built for Northern Nigeria's Circular Economy</span>
+    </div>
+  </div>
+</footer>
+
+<!-- SLIDE-OVER PRO-FORMA CART DRAWER -->
+<div class="drawer-backdrop" id="cartDrawer" onclick="if(event.target===this) toggleCart(false)">
+  <div class="drawer-panel">
+    <div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:1rem;border-bottom:1px solid var(--border-subtle);">
+        <h3 style="font-size:1.25rem;color:var(--earth);">Eco-Store Pro-Forma Cart</h3>
+        <button class="btn btn-outline" style="padding:0.35rem 0.8rem;" onclick="toggleCart(false)">Close</button>
+      </div>
+      <div id="cartItemsList" style="margin-top:1.25rem;display:flex;flex-direction:column;gap:0.85rem;"></div>
+    </div>
+
+    <div style="border-top:2px solid var(--earth);padding-top:1.1rem;margin-top:1.5rem;">
+      <div id="cartDiscountBadge" style="display:none;margin-bottom:0.5rem;" class="pill-badge"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.85rem;">
+        <span style="font-weight:700;color:var(--earth);">Estimated Pro-Forma Total</span>
+        <strong class="mono" id="cartTotal" style="font-size:1.35rem;color:var(--earth);">₦0</strong>
+      </div>
+      <div class="form-group">
+        <label for="orderBuyer">Buyer / Organization &amp; Delivery City</label>
+        <input type="text" id="orderBuyer" placeholder="e.g., Greenview Estate, Kaduna">
+      </div>
+      <div style="display:flex;gap:0.6rem;flex-direction:column;">
+        <button class="btn btn-lemon" style="width:100%;" onclick="checkoutProForma()">Generate Pro-Forma Invoice (Email)</button>
+        <button class="btn btn-whatsapp" style="width:100%;" onclick="checkoutProFormaWhatsApp()">Send Pro-Forma via WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL FOR VOUCHERS, CERTIFICATES & LIGHTBOX -->
+<div class="modal-backdrop" id="universalModal" onclick="if(event.target===this) closeModal()">
+  <div class="modal-card" id="modalBody"></div>
+</div>
+
+<!-- NON-BLOCKING TOAST NOTIFICATION -->
+<div class="toast-banner" id="toastBanner" role="status"></div>
+
+<script>
+  // =========================================================
+  // 0. NON-BLOCKING TOAST HELPER & BILINGUAL EN/HAUSA DICTIONARY
+  // =========================================================
+  function showToast(msg) {
+    const el = document.getElementById('toastBanner');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(window._toastTimer);
+    window._toastTimer = setTimeout(() => el.classList.remove('show'), 3600);
+  }
+
+  let currentLang = localStorage.getItem('doti_lang') || 'en';
+
+  const I18N = {
+    en: {
+      brandTag: "Northern Circular Grid",
+      navHome: "Home",
+      navNorth: "North & Drainage",
+      navRates: "Scrap Rates",
+      navStore: "Eco-Store & 2026 EPR",
+      navHubs: "Micro-Hubs & Margins",
+      navGallery: "Field Gallery",
+      navQuiz: "Waste Quiz",
+      navPickup: "Pickup & Hubs",
+      cartBtn: "Cart",
+      bookPickupBtn: "Book Pickup",
+      heroCta1: "Calculate Scrap Payout (₦/kg)",
+      heroCta2: "Explore Eco-Store & Corporate EPR",
+      tele1Label: "Regulatory Anchor (Nigeria)",
+      tele1Title: "2026 Plastic Waste & EPR Rules",
+      tele1Desc: "National Environmental (Plastic Waste Control) Regulations mandate producer take-back & recycled content tracking.",
+      tele2Label: "Northern Drainage Priority",
+      tele2Title: "Pure-Water Sachet & Film Capture",
+      tele2Desc: "Intercepting wind-blown LDPE/PP film before seasonal rains block urban kwata storm channels.",
+      tele3Label: "Direct Operations Desk",
+      tele3Desc: "B2B feedstock quotes, bulk eco-pavers, EPR retainers, facility audits & micro-hub onboarding.",
+      railKicker: "Interactive System Modules",
+      railHeading: "Select a doti-doti revenue & recovery engine",
+      railHint: "Hover to preview • Click to launch",
+      rail1Title: "Live Scrap Rates & Slip",
+      rail1Desc: "12 sorted grades from Clear PET & Pure-Water Sachets to HDPE, Copper & Cardboard.",
+      rail2Title: "Pavers, Grates & Posts",
+      rail2Desc: "Volume-tiered plastic-sand pavers, drainage covers & termite-proof fencing posts.",
+      rail3Title: "Corporate EPR & Feedstock",
+      rail3Desc: "Auditable recovery manifests for bottlers & FMCGs plus hot-washed PET/HDPE supply.",
+      rail4Title: "Micro-Hub ROI & Margins",
+      rail4Desc: "Unit economics planner for neighborhood aggregation hubs & contamination controls.",
+      rail5Title: "8-City Kwata Diagnostics",
+      rail5Desc: "Tricycle logistics for narrow Unguwanni lanes & Before/After drainage recovery.",
+      chainKicker: "Closed-Loop Engineering",
+      chainTitle: "The 4-Stage doti-doti Northern Circular Value Chain",
+      chainLead: "From narrow residential lanes and bustling markets to industrial polymers, drainage infrastructure, and Sahelian soil restoration.",
+      ratesKicker: "Transparent Weighbridge Pricing",
+      ratesTitle: "Live Naira Scrap Rates & Payout Estimator",
+      ratesLead: "Contamination, moisture, and sand reduce polymer recovery yields. Select your material grade, weight, sorting quality, and logistics mode to estimate your payout, generate a weighbridge slip, or lock the lot straight into Pickup Dispatch.",
+      northKicker: "Grounded Regional Engineering",
+      northTitle: "Why recycling in Northern Nigeria requires a different blueprint",
+      northLead: "Standard heavy compactor trucks fail in historic high-density wards, while Harmattan winds blow light sachet films straight into open storm drains before peak August rains.",
+      mapBadge: "INTERACTIVE 8-CITY CORRIDOR PINBOARD",
+      mapHint: "Click a city pin to inspect",
+      storeKicker: "Commercial & Industrial Revenue Engine",
+      storeTitle: "Eco-Store Products, Corporate 2026 EPR & Clean Feedstock",
+      storeLead: "Order finished recycled construction products with automatic bulk discounts, run a 2026 NESREA Plastic Waste Control compliance self-audit, or configure a Corporate Extended Producer Responsibility (EPR) recovery package.",
+      revTab1: "1. Recycled Eco-Store Catalog (8 Products)",
+      revTab2: "2. Corporate 2026 EPR & NESREA Checker",
+      revTab3: "3. B2B Feedstock & Facility Audits",
+      eprCfgTitle: "Corporate EPR & Recovery Package Configurator",
+      eprCfgDesc: "Producers, bottlers, and importers placing packaged goods on the Northern Nigerian market require verifiable collection, sorting, and batch documentation.",
+      eprLblCo: "Company / Brand Name",
+      eprLblTon: "Monthly Recovery Target (Tonnes)",
+      eprLblTier: "Compliance & Audit Tier",
+      eprLblCor: "Target Northern Corridors",
+      eprRetLabel: "Estimated Monthly Retainer",
+      galKicker: "Visual Field Documentation & Print Signage",
+      galTitle: "doti-doti Field Operations & Circular Gallery",
+      galLead: "Filter across collection sweeps, sorting & baling floors, drainage recovery works, and finished recycled construction products—or generate printable A4 Hausa/English bin posters.",
+      openPosterBtn: "Print A4 Hausa/English Bin Poster",
+      calcHeading: "Weighbridge & Payout Calculator",
+      calcLbl1: "1. Select Recyclable Material Grade",
+      calcLbl2: "2. Estimated Weight (kg)",
+      calcLbl3: "3. Sorting & Moisture Condition",
+      qualOpt1: "Clean, Dry & De-labeled (+8% Quality Bonus)",
+      qualOpt2: "Standard Sorted & Dry (100% Base Rate)",
+      qualOpt3: "Mixed / Dusty / Damp (-18% Processing Deduction)",
+      calcLbl4: "4. Delivery / Collection Mode",
+      logOpt1: "Hub Drop-Off (Full Weighbridge Rate)",
+      logOpt2: "Zone Tricycle / Truck Pickup (-₦15/kg transport)",
+      calcLbl5: "5. Payout Channel",
+      chanOpt1: "Instant Bank Transfer / Mobile Money",
+      chanOpt2: "doti-doti Eco-Store Credit (+5% Bonus)",
+      netPayoutLabel: "Estimated Net Payout",
+      slipBtn: "Generate Weighbridge Slip",
+      lockPickupBtn: "Lock Lot & Book Pickup →",
+      quizKicker: "Civic & Technical Education",
+      quizTitle: "Northern Nigeria Waste & Circular Economy Quiz",
+      quizLead: "Test your practical knowledge of polymer sorting, drainage flood prevention, soil composting, and Nigeria's 2026 plastic waste rules. Score 7/10 or higher to unlock a personalized doti-doti Circular Champion Certificate.",
+      pickupKicker: "Dispatch, Ward Drop-Offs & Partner Onboarding",
+      pickupTitle: "Schedule a Pickup, Locate a Ward Hub, or Join as a Collector",
+      pickupLead: "Every dispatch request generates an instant tracking code saved in your browser and prepares a direct dispatch brief to hephzibahvictor29@gmail.com.",
+      pkFormTitle: "Book Scrap / Recyclable Collection",
+      pkLblName: "Full Name / Business Name",
+      pkLblPhone: "Phone / WhatsApp Number",
+      pkLblCity: "Northern Hub City",
+      pkLblWeight: "Estimated Weight (kg)",
+      pkLblMat: "Primary Materials in Lot",
+      pkLblAddr: "Street / Ward Landmark for Tricycle or Truck Access",
+      pkSubmitBtn: "Confirm Dispatch & Generate ID",
+      pkWhatsAppBtn: "Send via WhatsApp",
+      pkRecentTitle: "Your Recent Dispatch Tickets",
+      exportCsvBtn: "Export CSV",
+      colBadge: "Mai Bola & Youth Hub Network",
+      colTitle: "Register as an Affiliated Collector or Micro-Hub",
+      colDesc: "We equip registered independent collectors (Mai Bola) and neighborhood aggregators with heavy-duty sorting sacks, protective gloves, calibrated hanging scales, and guaranteed daily buyback prices.",
+      colLblName: "Collector / Group Leader Name",
+      colLblWard: "Ward & City",
+      colLblPhone: "Phone Number",
+      colSubmitBtn: "Submit Collector Enrollment"
+    },
+    ha: {
+      brandTag: "Cibiyar Tattara Shara ta Arewa",
+      navHome: "Babban Shafi",
+      navNorth: "Arewa da Kwata",
+      navRates: "Farashin Kaya",
+      navStore: "Shagon Eco & EPR",
+      navHubs: "Cibiyoyin Unguwa",
+      navGallery: "Hotunan Aiki",
+      navQuiz: "Gwajin Ilimi",
+      navPickup: "Kiran Mota & Cibiyoyi",
+      cartBtn: "Kwando",
+      bookPickupBtn: "Kira Mota",
+      heroCta1: "Lissafa Kudin Kayanka (₦/kg)",
+      heroCta2: "Duba Shagon Eco da EPR 2026",
+      tele1Label: "Dokar Kasa (Najeriya)",
+      tele1Title: "Dokokin Roba da EPR na 2026",
+      tele1Desc: "Dokokin kare muhalli sun wajabta wa kamfanoni su rika tattara robar da suke fitarwa kasuwa.",
+      tele2Label: "Kare Magudanan Ruwa na Arewa",
+      tele2Title: "Tattara Ledar Pure-Water",
+      tele2Desc: "Hana iskar Harmattan da ruwan sama toshe magudanan ruwa (kwata) a biranen Arewa.",
+      tele3Label: "Ofishin Gudanarwa",
+      tele3Desc: "Sayen robobi masu yawa, bulo na roba, kwangilar EPR da bude cibiyar unguwa.",
+      railKicker: "Sassan Aikin Tsarin",
+      railHeading: "Zabi sashen ciniki ko tattara kayan sake sarrafawa",
+      railHint: "Dora bera don dubawa • Danna don budewa",
+      rail1Title: "Farashin Kaya da Sikeli",
+      rail1Desc: "Nau'ikan kaya 12 daga kwalaben roba da ledar pure-water zuwa karfe, tagulla da kwali.",
+      rail2Title: "Bulo, Murfin Kwata da Turaku",
+      rail2Desc: "Bulon roba da yashi mai karfi, murfin magudanar ruwa da turakun shinge marasa cin gara.",
+      rail3Title: "EPR na Kamfanoni 2026",
+      rail3Desc: "Takardun shaida ga kamfanonin abin sha da masana'antu masu sayen tsaftataccen roba.",
+      rail4Title: "Ribar Cibiyar Unguwa",
+      rail4Desc: "Lissafin ribar bude cibiyar sayen kaya a unguwa da kula da danshi ko yashi.",
+      rail5Title: "Binciken Biranen Arewa 8",
+      rail5Desc: "Amfani da Keke Napep a lungunan Unguwanni da share magudanan ruwa.",
+      chainKicker: "Tsarin Sake Sarrafawa",
+      chainTitle: "Matakai 4 na Tsarin Tattara Shara na doti-doti a Arewa",
+      chainLead: "Daga lungunan unguwanni da kasuwanni zuwa masana'antu, gina magudanan ruwa, da takin noman Arewa.",
+      ratesKicker: "Farashin Sikeli na Gaskiya",
+      ratesTitle: "Farashin Naira da Mai Lissafin Kudi",
+      ratesLead: "Danshi da yashi suna rage darajar roba. Zabi nau'in kaya, nauyi (kg), tsafta, da hanyar kawowa don sanin kudinka ko kiran motar dauka kai tsaye.",
+      northKicker: "Injiniyancin Muhalli na Arewa",
+      northTitle: "Me ya sa sake sarrafa shara a Arewacin Najeriya ke bukatar tsari na musamman",
+      northLead: "Manyan motocin shara ba sa iya shiga kunkuntar lungunan Unguwanni, yayin da iskar Harmattan ke kada ledar pure-water cikin kwata kafin damina.",
+      mapBadge: "TASWIRAR BIRANEN AREWA 8",
+      mapHint: "Danna alamar birni don dubawa",
+      storeKicker: "Kasuwanci da Masana'antu",
+      storeTitle: "Kayayyakin Shagon Eco, EPR na 2026 da Albarkatun Masana'anta",
+      storeLead: "Yi odar bulon roba da murfin kwata masu rangwame, duba bin dokar NESREA ta 2026, ko tsara kwangilar EPR ta kamfani.",
+      revTab1: "1. Kayayyakin Shagon Eco (8)",
+      revTab2: "2. EPR na 2026 da Binciken NESREA",
+      revTab3: "3. Sayen Roba Masu Yawa & Binciken Wuri",
+      eprCfgTitle: "Mai Tsara Kwangilar EPR ta Kamfani",
+      eprCfgDesc: "Kamfanonin abin sha da masu shigo da kaya suna bukatar shaidar tattara robar da suka fitar a Arewa.",
+      eprLblCo: "Sunan Kamfani",
+      eprLblTon: "Adadin Ton a Wata (Tonnes)",
+      eprLblTier: "Matakin Bincike da Tattarawa",
+      eprLblCor: "Biranen Arewa da Za a Rufe",
+      eprRetLabel: "Kimanin Kudin Wata-Wata",
+      galKicker: "Hotunan Aiki da Fastocin Ware Shara",
+      galTitle: "Hotunan Aikin doti-doti a Filin Daga",
+      galLead: "Duba ayyukan tattarawa, ware robobi, share kwata, da kayan gini—ko buga fastar A4 ta Hausa da Turanci don kwandon shara.",
+      openPosterBtn: "Buga Fastar Kwandon Shara (A4)",
+      calcHeading: "Mai Lissafin Kudin Sikeli",
+      calcLbl1: "1. Zabi Nau'in Kaya",
+      calcLbl2: "2. Kimanin Nauyi (kg)",
+      calcLbl3: "3. Yanayin Tsafta da Bushewa",
+      qualOpt1: "Tsaftatacce, Busasshe ba Lakabi (+8% Karin Kudi)",
+      qualOpt2: "An Ware shi Kuma Busasshe (100% Farashi)",
+      qualOpt3: "A Cakude / Mai Kura ko Danshi (-18% Ragi)",
+      calcLbl4: "4. Hanyar Kawowa ko Dauka",
+      logOpt1: "Kawo Cibiyar doti-doti da Kanka (Cikakken Farashi)",
+      logOpt2: "Kiran Keke ko Mota ta Unguwa (-₦15/kg kudin mota)",
+      calcLbl5: "5. Hanyar Karbar Kudi",
+      chanOpt1: "Tura Kudi Banki / Mobile Money Nan Take",
+      chanOpt2: "Katin Sayayya a Shagon Eco (+5% Kari)",
+      netPayoutLabel: "Kimanin Kudin da Za Ka Karba",
+      slipBtn: "Fitar da Takardar Sikeli",
+      lockPickupBtn: "Ajiye Kaya & Kira Mota →",
+      quizKicker: "Ilimin Kare Muhalli",
+      quizTitle: "Gwajin Ilimin Sake Sarrafa Shara a Arewa",
+      quizLead: "Gwada saninka kan ware robobi, hana ambaliyar kwata, takin gargajiya da dokar 2026. Sami maki 7/10 ko fiye don samun Takardar Shaida.",
+      pickupKicker: "Kiran Mota, Cibiyoyin Unguwa da Rajistar Mai Bola",
+      pickupTitle: "Yi Odar Daukar Kaya, Duba Cibiyar Unguwa, ko Shiga Kungiyar Mai Bola",
+      pickupLead: "Kowace oda tana samar da lambar bibiya a wayarka sannan ta tura sakon gaggawa zuwa hephzibahvictor29@gmail.com.",
+      pkFormTitle: "Yi Odar Daukar Kayan Sake Sarrafawa",
+      pkLblName: "Cikakken Suna / Sunan Shago",
+      pkLblPhone: "Lambar Waya / WhatsApp",
+      pkLblCity: "Birnin Arewa",
+      pkLblWeight: "Kimanin Nauyi (kg)",
+      pkLblMat: "Manyan Kayan da ke Ciki",
+      pkLblAddr: "Unguwa da Alamar Gida don Shigar Keke ko Mota",
+      pkSubmitBtn: "Tabbatar da Oda & Sami Lambar Bibiya",
+      pkWhatsAppBtn: "Aika ta WhatsApp",
+      pkRecentTitle: "Ododinka na Kwanan Nan",
+      exportCsvBtn: "Sauke CSV",
+      colBadge: "Kungiyar Mai Bola da Matasa",
+      colTitle: "Yi Rajista a Matsayin Mai Bola ko Wakilin Unguwa",
+      colDesc: "Muna bai wa masu tattara kaya (Mai Bola) buhuna masu kwari, safar hannu, sikelin awo, da tabbacin sayen kaya kullum.",
+      colLblName: "Sunan Mai Tattara Kaya / Shugaba",
+      colLblWard: "Unguwa da Birni",
+      colLblPhone: "Lambar Waya",
+      colSubmitBtn: "Aika Rajistar Mai Bola"
+    }
+  };
+
+  function setLanguage(lang) {
+    currentLang = lang;
+    localStorage.setItem('doti_lang', lang);
+    document.getElementById('langBtn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('langBtn-ha').classList.toggle('active', lang === 'ha');
+
+    const dict = I18N[lang] || I18N.en;
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (dict[key]) el.textContent = dict[key];
+    });
+    renderQuiz();
+  }
+
+  // =========================================================
+  // 1. VERIFIED REGIONAL & OPERATIONAL DATA
+  // =========================================================
+  const SPOTLIGHTS = [
+    {
+      eyebrow: "Northern Nigeria Circular Infrastructure • 2026 EPR Ready",
+      title: "Turning Northern Nigeria's <em>plastic &amp; organic waste</em> into flood-free drains, durable pavers &amp; verified EPR recovery.",
+      desc: "Built specifically for Kano, Kaduna, Abuja FCT, Sokoto, Zaria, Bauchi, Maiduguri, and Yola—connecting neighborhood Mai Bola collectors, weighbridge transparency, recycled construction blocks, micro-hub franchises, and auditable 2026 Plastic Waste Control compliance.",
+      bg: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      eyebrow: "Eco-Manufacturing • Plastic-Sand Construction",
+      title: "High-load <em>interlocking pavers &amp; drainage grates</em> cast from recovered sachet film and quarry sand.",
+      desc: "Engineered to resist moisture absorption, cracking, and rust across estates, commercial yards, motor parks, and municipal storm channels—with automatic 7%–12% bulk project discounts.",
+      bg: "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      eyebrow: "Corporate Compliance • 2026 Plastic Waste Control",
+      title: "Auditable <em>Extended Producer Responsibility (EPR)</em> recovery manifests for FMCG &amp; beverage brands.",
+      desc: "Calibrated weighbridge records, ward-level collection traceability, and clean polymer flaking aligned with Nigeria's 2026 plastic waste regulations.",
+      bg: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      eyebrow: "Sahel & Savanna Urban Logistics",
+      title: "Tricycle aggregation built for narrow <em>Unguwanni</em> lanes and Harmattan wind-blown film.",
+      desc: "Decentralized ward drop-off cages and Keke collection sweeps intercept plastics before seasonal rains trigger urban flash flooding.",
+      bg: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1400&q=80"
+    },
+    {
+      eyebrow: "Asset-Light Expansion • Micro-Hub Franchises",
+      title: "Empowering local entrepreneurs to run <em>high-margin aggregation hubs</em> across Northern wards.",
+      desc: "Standardized sorting protocols, calibrated digital scales, moisture shrinkage controls, and guaranteed industrial offtake.",
+      bg: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1400&q=80"
+    }
+  ];
+
+  const NORTHERN_CITIES = [
+    {
+      name: "Kano",
+      zone: "North-West Commercial Hub",
+      challenge: "Dense historic Unguwanni wards (Fagge, Kurna, Jakara) where wide compactor trucks cannot enter, combined with high sachet-water consumption in Sabon Gari & Kantin Kwari markets.",
+      solution: "Motorized tricycle (Keke) feeder fleet + ward micro-aggregation cages + baling hub serving Sharada and Challawa industrial processors.",
+      primaryStreams: "LDPE pure-water sachets, Clear PET bottles, PP woven sacks, Corrugated cartons"
+    },
+    {
+      name: "Kaduna",
+      zone: "North-West Industrial & Transit Corridor",
+      challenge: "Heavy packaging runoff along Kakuri, Tudun Wada, and Barnawa storm channels feeding the River Kaduna basin during peak rainy months.",
+      solution: "Perimeter drainage grating upgrades using recycled plastic-sand slabs plus institutional segregation contracts with schools, barracks, and estates.",
+      primaryStreams: "PET beverage bottles, HDPE containers, Rigid PP crates, Scrap metals"
+    },
+    {
+      name: "Abuja FCT",
+      zone: "North-Central Federal Capital",
+      challenge: "High per-capita packaged beverage and retail waste across Kubwa, Nyanya, Gwarinpa, and Wuse commercial districts requiring Corporate EPR reporting.",
+      solution: "Corporate EPR recovery partnerships, estate color-coded bin subscriptions, and high-purity PET flaking for closed-loop manufacturers.",
+      primaryStreams: "Clear/Blue PET, Aluminum cans, Office paper/cardboard, E-waste & batteries"
+    },
+    {
+      name: "Sokoto",
+      zone: "Sahelian Arid & Agricultural Belt",
+      challenge: "Strong Harmattan winds scattering light polyethylene carrier bags (leda) across open drains and sandy farmland, plus organic matter depletion in Sahelian soils.",
+      solution: "Wind-screened sachet buyback points and aerobic co-composting of market vegetable waste into Doti-Compost soil conditioner.",
+      primaryStreams: "LDPE film/sachets, Market organics, HDPE jerrycans, Agricultural twine"
+    },
+    {
+      name: "Zaria",
+      zone: "Academic & Institutional Cluster",
+      challenge: "Concentrated student hostel, cafeteria, and market waste across Samaru, Sabon Gari, and Tudun Wada with high daily sachet and takeaway pack turnover.",
+      solution: "Campus Eco-Ambassador buyback kiosks, hostel segregation cages, and student circular literacy challenges.",
+      primaryStreams: "Pure-water sachets, PET bottles, Takeaway PP tubs, Cardboard"
+    },
+    {
+      name: "Bauchi",
+      zone: "North-East Gateway",
+      challenge: "Open drainage siltation in Wunti and Yelwa corridors mixed with wind-blown film packaging and seasonal agricultural market residues.",
+      solution: "Ward-level collector cooperative onboarding with calibrated hanging scales and plastic-sand interlocking pavers for public walkways.",
+      primaryStreams: "LDPE sachets, PET, HDPE, Organic market waste"
+    },
+    {
+      name: "Maiduguri",
+      zone: "Borno Urban Resilience Hub",
+      challenge: "High humanitarian and household packaging volumes (jerrycans, sachets, woven tarps) alongside extreme heat and sandy terrain.",
+      solution: "Heavy-duty HDPE granulation, UV-stabilized recycled fencing posts, and safe PPE-supported collector aggregation.",
+      primaryStreams: "HDPE jerrycans, PP woven bags, PET bottles, Aluminum"
+    },
+    {
+      name: "Yola / Jimeta",
+      zone: "Upper Benue River Basin",
+      challenge: "Riverine flood vulnerability in Jimeta low-lying wards whenever plastic film and bottles obstruct drainage outfalls into the Benue.",
+      solution: "Pre-rainy-season kwata clearance drives paired with cash-on-weight sachet & bottle redemption points.",
+      primaryStreams: "PET bottles, LDPE sachets, Mixed rigid plastics, Scrap iron"
+    }
+  ];
+
+  const WARD_HUB_DIRECTORY = [
+    { city: "Kano", hub: "Sabon Gari & Fagge Ward Micro-Hub (Near France Rd Junction)", schedule: "Mon–Sat • 7:30 AM – 6:00 PM (Daily 9 AM Keke Sweep)", streams: "PET, Pure-Water Sachets, Cartons • 500kg Digital Platform Scale & Manual Baler" },
+    { city: "Kano", hub: "Kurna Asabe / Rijiyar Lemo Aggregation Cage", schedule: "Mon–Sat • 8:00 AM – 5:30 PM (Tue/Fri Truck Evacuation)", streams: "LDPE Film, HDPE Jerrycans, PP Sacks • Hanging Scale & Dry-Lot Inspection" },
+    { city: "Kano", hub: "Sharada Phase II Industrial Sorting & Flaking Depot", schedule: "Mon–Sat • 7:00 AM – 6:30 PM (Bulk B2B Weighbridge)", streams: "All 12 Grades • 2-Tonne Weighbridge, Hydraulic Baler & Hot-Wash Line" },
+    { city: "Kaduna", hub: "Kakuri Industrial & Makera Ward Hub", schedule: "Mon–Sat • 7:30 AM – 6:00 PM (Daily Commercial Sweep)", streams: "PET, HDPE, Metals, Batteries • Hydraulic Baling & Paver Casting Yard" },
+    { city: "Kaduna", hub: "Tudun Wada / Barnawa Market Drop-Off Point", schedule: "Mon–Sat • 8:00 AM – 5:00 PM (Mon/Thu Keke Sweep)", streams: "Sachets, PET Bottles, Cartons • Instant Mobile Money Payout" },
+    { city: "Abuja FCT", hub: "Kubwa Arab Road & Byazhin Collector Depot", schedule: "Mon–Sat • 7:30 AM – 6:00 PM (Daily EPR Route)", streams: "Clear/Blue PET, Aluminum Cans, Cartons • EPR Barcode Batch Logging" },
+    { city: "Abuja FCT", hub: "Nyanya / Karu Corridor Aggregation Point", schedule: "Mon–Sat • 8:00 AM – 5:30 PM (Wed/Sat Truck Sweep)", streams: "PET, LDPE Sachets, HDPE • Calibrated Platform Scale" },
+    { city: "Sokoto", hub: "Arkilla & Sokoto Central Market Eco-Cage", schedule: "Mon–Sat • 7:30 AM – 5:30 PM (Daily Market Organic & Film Sweep)", streams: "LDPE Sachets, Market Vegetable Organics, HDPE • Compost Windrow Bay" },
+    { city: "Zaria", hub: "Samaru Main Gate & Sabon Gari Campus Kiosk", schedule: "Mon–Sat • 8:00 AM – 6:00 PM (Tue/Fri Campus Sweep)", streams: "Pure-Water Sachets, PET, PP Takeaway Packs • Student Redemption Scale" },
+    { city: "Zaria", hub: "Tudun Wada Zaria Ward Redemption Cage", schedule: "Mon–Sat • 8:00 AM – 5:00 PM (Wed/Sat Keke Sweep)", streams: "PET Bottles, LDPE Film, Scrap Iron • Calibrated Hanging Scale" },
+    { city: "Bauchi", hub: "Wunti Market & Yelwa Ward Aggregation Hub", schedule: "Mon–Sat • 8:00 AM – 5:30 PM (Mon/Thu Keke Sweep)", streams: "LDPE Film, PET, HDPE, Organics • Eco-Paver Curing Yard" },
+    { city: "Maiduguri", hub: "Bulumkutu & Monday Market Corridor Depot", schedule: "Mon–Sat • 7:30 AM – 5:00 PM (Daily Perimeter Sweep)", streams: "HDPE Jerrycans, PP Woven Bags, PET, Aluminum • PPE Collector Station" },
+    { city: "Yola / Jimeta", hub: "Jimeta Modern Market & Karewa Outfall Hub", schedule: "Mon–Sat • 7:30 AM – 5:30 PM (Pre-Rain Kwata Sweep)", streams: "LDPE Sachets, PET, Rigid Plastics, Iron • Drainage Grate Casting Bay" }
+  ];
+
+  const SCRAP_GRADES = [
+    { code: "PET-01", name: "Clear / Light-Blue PET Bottles (De-labeled)", rate: 320 },
+    { code: "PET-02", name: "Mixed / Green / Colored PET Bottles", rate: 240 },
+    { code: "LDPE-01", name: "Pure-Water Sachets (Clean, Dry & Baled)", rate: 260 },
+    { code: "LDPE-02", name: "Mixed Carrier Bags / Leda Film (Dry)", rate: 170 },
+    { code: "HDPE-01", name: "HDPE Jerrycans & Rigid Bottles (Clean)", rate: 380 },
+    { code: "PP-01", name: "PP Woven Sacks, Chairs & Crates", rate: 290 },
+    { code: "ALU-01", name: "Crushed Aluminum Beverage Cans", rate: 1350 },
+    { code: "COP-01", name: "Clean Copper Wire / Plumbing Scrap", rate: 6800 },
+    { code: "STL-01", name: "Heavy Cast Iron & Structural Steel Scrap", rate: 340 },
+    { code: "OCC-01", name: "Corrugated Cardboard Cartons (Dry)", rate: 120 },
+    { code: "BAT-01", name: "Used Lead-Acid Inverter / Car Batteries", rate: 620 },
+    { code: "ORG-01", name: "Sorted Market Fruit & Vegetable Organics (Bulk)", rate: 25 }
+  ];
+
+  const ECO_PRODUCTS = [
+    {
+      id: "prod-paver",
+      name: "Heavy-Duty Interlocking Eco-Pavers (60mm)",
+      unit: "Per Square Meter (36 blocks/m²)",
+      price: 7800,
+      img: "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=800&q=80",
+      desc: "Cast from 70% clean quarry sand and 30% melted LDPE/HDPE plastic. High compressive strength, zero water seepage, and chip-resistant for driveways and walkways."
+    },
+    {
+      id: "prod-grate",
+      name: "Reinforced Kwata Drainage Cover Slab",
+      unit: "Per Unit (600mm × 450mm × 50mm)",
+      price: 9500,
+      img: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80",
+      desc: "Non-rusting, zero-scrap-theft composite storm drain cover designed to keep sachets and silt out of neighborhood gutters while supporting pedestrian and light vehicle loads."
+    },
+    {
+      id: "prod-post",
+      name: "Termite-Proof HDPE Farm & Estate Fencing Post",
+      unit: "Per 2.4m Post (100mm × 100mm)",
+      price: 6400,
+      img: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80",
+      desc: "Solid extruded recycled HDPE timber alternative. Impervious to termites, rot, and Sahelian sun—ideal for ranches, orchards, and perimeter fencing."
+    },
+    {
+      id: "prod-compost",
+      name: "Doti-Compost Rich Organic Soil Booster",
+      unit: "Per 50kg Woven Bag",
+      price: 4200,
+      img: "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80",
+      desc: "Aerobically cured organic compost screened to enrich sandy Northern soils, improve water retention, and boost vegetable and grain yields."
+    },
+    {
+      id: "prod-bins",
+      name: "3-Stream Commercial Segregation Bin Set",
+      unit: "Set of 3 (120L Heavy-Duty Bins)",
+      price: 68000,
+      img: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80",
+      desc: "Color-coded institutional bins (Plastics/Sachets, Paper/Metals, Organics) with Hausa & English sorting pictograms for schools, offices, and estates."
+    },
+    {
+      id: "prod-flake",
+      name: "Hot-Washed Clear PET Flake Sample Bag",
+      unit: "Per 25kg Industrial Trial Bag",
+      price: 16500,
+      img: "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=800&q=80",
+      desc: "Laboratory-checked low-PVC, de-labeled clear PET flakes ready for extrusion, strapping, or fibre spinning trials."
+    },
+    {
+      id: "prod-kerb",
+      name: "Heavy-Duty Recycled Plastic-Sand Road Kerbstone",
+      unit: "Per Linear Meter (1000mm × 250mm × 125mm)",
+      price: 8200,
+      img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80",
+      desc: "High-impact composite road edge kerbstone resistant to vehicle wheel chipping and weathering for estate roads and motor parks."
+    },
+    {
+      id: "prod-bump",
+      name: "Modular Recycled HDPE Traffic Speed Bump",
+      unit: "Per 1.0m Interlocking Section",
+      price: 18500,
+      img: "https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=800&q=80",
+      desc: "High-visibility yellow/earth composite speed calming module for school zones, hospital driveways, and commercial complexes."
+    }
+  ];
+
+  const GALLERY_ITEMS = [
+    {
+      cat: "collection",
+      title: "Tricycle (Keke) Feeder Collection in Dense Wards",
+      location: "Kano & Zaria Corridors",
+      img: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=900&q=80",
+      caption: "Compact motorized tricycles navigate narrow Unguwanni streets where heavy compactor trucks cannot pass."
+    },
+    {
+      cat: "collection",
+      title: "Resin-by-Resin Conveyor & Table Sorting",
+      location: "Regional Aggregation Hub",
+      img: "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=900&q=80",
+      caption: "Separating clear PET, colored PET, HDPE jerrycans, and LDPE sachet film to prevent cross-polymer contamination."
+    },
+    {
+      cat: "collection",
+      title: "Calibrated Digital Scale Weighbridge Verification",
+      location: "Sabon Gari & Kakuri Depots",
+      img: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80",
+      caption: "Every collector delivery is weighed transparently on certified digital scales with instant Naira payout."
+    },
+    {
+      cat: "drainage",
+      title: "Pre-Rainy-Season Kwata Channel Clearance",
+      location: "Kaduna & Jimeta Outfalls",
+      img: "https://images.unsplash.com/photo-1605600659908-0ef719419d41?auto=format&fit=crop&w=900&q=80",
+      caption: "Removing trapped pure-water sachets and wind-blown film from urban storm drains before peak rainfall."
+    },
+    {
+      cat: "drainage",
+      title: "Composite Drainage Cover Slab Installation",
+      location: "Wunti & Tudun Wada Corridors",
+      img: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80",
+      caption: "Non-rusting recycled plastic-sand slabs prevent solid waste from entering neighborhood storm channels."
+    },
+    {
+      cat: "products",
+      title: "Plastic-Sand Interlocking Paving Block Casting",
+      location: "doti-doti Eco-Manufacturing Line",
+      img: "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=900&q=80",
+      caption: "Densified LDPE/HDPE film blended with washed sand produces high-load interlocking pavers for estates and parks."
+    },
+    {
+      cat: "products",
+      title: "Termite-Proof Recycled HDPE Fencing Posts",
+      location: "Agricultural Supply Yard",
+      img: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+      caption: "Extruded HDPE posts resist termites, moisture rot, and harsh sun across Northern ranches and farms."
+    },
+    {
+      cat: "compost",
+      title: "Aerobic Market Organic Composting Windrows",
+      location: "Sokoto & Bauchi Soil Hubs",
+      img: "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80",
+      caption: "Turning segregated fruit and vegetable market scraps into nutrient-dense soil conditioner for Sahelian farms."
+    },
+    {
+      cat: "compost",
+      title: "Screened Doti-Compost 50kg Bagging Line",
+      location: "Sahel Soil Restoration Unit",
+      img: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+      caption: "Mature, pathogen-free organic compost packaged for dry-season vegetable and grain growers."
+    }
+  ];
+
+  const QUIZ_QUESTIONS_EN = [
+    {
+      q: "Why do standard heavy municipal compactor trucks struggle in many historic Northern Nigerian neighborhoods (Unguwanni)?",
+      opts: [
+        "Narrow residential lanes and soft sandy verges restrict large truck access",
+        "Plastics do not exist in historic wards",
+        "Heavy trucks only work during Harmattan"
+      ],
+      ans: 0,
+      exp: "Narrow ward access roads require decentralized tricycle (Keke) feeder sweeps and neighborhood aggregation cages."
+    },
+    {
+      q: "Which polymer resin are most Nigerian 'pure-water' sachets made from?",
+      opts: [
+        "PVC (Polyvinyl Chloride)",
+        "LDPE (Low-Density Polyethylene)",
+        "Polystyrene Foam"
+      ],
+      ans: 1,
+      exp: "Pure-water sachets are primarily LDPE film—highly recyclable into pavers, drainage slabs, and blown film when kept dry and sand-free."
+    },
+    {
+      q: "What is the primary cause of urban flash flooding in cities like Kano, Kaduna, and Yola during heavy rains?",
+      opts: [
+        "Too many concrete paving stones",
+        "Storm drains (kwata) choked with uncollected plastic sachets, bags, and silt",
+        "Underground aquifers overflowing"
+      ],
+      ans: 1,
+      exp: "Wind-blown sachets and carrier bags block drainage culverts, preventing rainwater runoff."
+    },
+    {
+      q: "Under Nigeria's 2026 Plastic Waste Control Regulations, what does EPR stand for?",
+      opts: [
+        "Emergency Plastic Rationing",
+        "Extended Producer Responsibility",
+        "Environmental Permit Renewal"
+      ],
+      ans: 1,
+      exp: "Extended Producer Responsibility requires producers and importers to fund and track the recovery of packaging placed on the market."
+    },
+    {
+      q: "Why does removing PVC labels and bottle caps increase the value of clear PET bottles?",
+      opts: [
+        "PVC melts at a different temperature and degrades clear PET flakes during extrusion",
+        "Bottle caps are illegal to recycle",
+        "Labels make bottles weigh less"
+      ],
+      ans: 0,
+      exp: "Even tiny amounts of PVC contamination ruin a batch of hot-washed PET flakes."
+    },
+    {
+      q: "What advantage do plastic-sand drainage covers have over cast-iron manhole/gutter grates?",
+      opts: [
+        "They dissolve in rainwater",
+        "They do not rust and have near-zero theft value for illegal metal smelters",
+        "They are lighter than cardboard"
+      ],
+      ans: 1,
+      exp: "Composite plastic-sand covers resist corrosion and are rarely stolen, keeping drains safely covered."
+    },
+    {
+      q: "How does aerobic composting of market organic waste help Sahelian agriculture?",
+      opts: [
+        "It increases soil organic matter and water-holding capacity in sandy soils",
+        "It replaces irrigation water completely",
+        "It turns sand into clay overnight"
+      ],
+      ans: 0,
+      exp: "Compost improves moisture retention and soil structure in arid and semi-arid Northern farmlands."
+    },
+    {
+      q: "Why should used lead-acid inverter and vehicle batteries never be dumped in open soil or gutters?",
+      opts: [
+        "They contain toxic lead and sulfuric acid that contaminate groundwater",
+        "They catch fire in cold weather",
+        "They attract termites"
+      ],
+      ans: 0,
+      exp: "Lead and acid leach into shallow wells and boreholes; batteries must go to licensed smelters."
+    },
+    {
+      q: "What is the role of informal waste pickers (Mai Bola) in doti-doti's model?",
+      opts: [
+        "They are replaced completely by robots",
+        "They are formalized with PPE, fair calibrated scales, and guaranteed hub buyback rates",
+        "They only collect glass"
+      ],
+      ans: 1,
+      exp: "Integrating existing collectors boosts recovery volume while improving worker safety and income."
+    },
+    {
+      q: "Which sorting practice earns the highest price per kilogram at a doti-doti weighbridge?",
+      opts: [
+        "Mixing wet food waste with uncrushed bottles",
+        "Pre-sorting by resin type, keeping materials dry and free of sand/stones",
+        "Burning sachets into lumps first"
+      ],
+      ans: 1,
+      exp: "Clean, dry, single-resin lots require minimal washing and earn top weighbridge rates."
+    }
+  ];
+
+  const QUIZ_QUESTIONS_HA = [
+    {
+      q: "Me ya sa manyan motocin kwashe shara ke shan wahala a tsofaffin unguwannin Arewa (Unguwanni)?",
+      opts: [
+        "Kunkuntar hanyoyin unguwa da yashi suna hana manyan motoci shiga",
+        "Babu roba a tsofaffin unguwanni",
+        "Manyan motoci suna aiki ne kawai lokacin Harmattan"
+      ],
+      ans: 0,
+      exp: "Kunkuntar hanyoyin unguwa suna bukatar kananan Keke Napep na daukar kaya da kejin tattarawa."
+    },
+    {
+      q: "Wane nau'in roba ake yin ledar 'pure-water' ta Najeriya da shi?",
+      opts: [
+        "PVC",
+        "LDPE (Low-Density Polyethylene)",
+        "Kumfa (Polystyrene)"
+      ],
+      ans: 1,
+      exp: "Ledar pure-water ita ce LDPE—ana sake sarrafa ta zuwa bulon roba da murfin kwata idan tana bushe."
+    },
+    {
+      q: "Me ke haddasa ambaliyar ruwa a biranen Kano, Kaduna da Yola lokacin damina?",
+      opts: [
+        "Yawan duwatsun shimfida hanya",
+        "Toshewar magudanan ruwa (kwata) da ledar pure-water da yashi",
+        "Ruwan karkashin kasa"
+      ],
+      ans: 1,
+      exp: "Leda da kwalabe da iska ke kadawa suna toshe hanyoyin ruwa."
+    },
+    {
+      q: "A karkashin dokar sarrafa roba ta Najeriya ta 2026, me EPR ke nufi?",
+      opts: [
+        "Rage amfani da roba na gaggawa",
+        "Nauyin Kamfanoni na Tattara Robar da Suka Fitar (Extended Producer Responsibility)",
+        "Sabunta lasisin muhalli"
+      ],
+      ans: 1,
+      exp: "EPR yana wajabta wa kamfanoni su dauki nauyin tattara robar da suke fitarwa kasuwa."
+    },
+    {
+      q: "Me ya sa cire lakabi da murfin kwalba ke kara farashin kwalaben PET?",
+      opts: [
+        "Lakabin PVC yana lalata narkakken PET a masana'anta",
+        "An hana sake sarrafa murfin kwalba",
+        "Lakabi yana rage nauyin kwalba"
+      ],
+      ans: 0,
+      exp: "Kankanin PVC yana bata ingancin tsaftataccen PET."
+    },
+    {
+      q: "Wace fa'ida murfin kwata na roba da yashi ke da ita fiye da na karfe?",
+      opts: [
+        "Yana narkewa a ruwan sama",
+        "Ba ya tsatsa kuma barayin karfe ba sa sace shi",
+        "Ya fi kwali rashin nauyi"
+      ],
+      ans: 1,
+      exp: "Murfin roba da yashi ba ya tsatsa kuma ba shi da daraja ga masu narkar da karfe."
+    },
+    {
+      q: "Ta yaya takin gargajiya (compost) daga sharar kasuwa ke taimakon noman Arewa?",
+      opts: [
+        "Yana kara wa kasar yashi danshi da albarkar noma",
+        "Yana maye gurbin ruwan ban-ruwa gaba daya",
+        "Yana mayar da yashi yumbu dare daya"
+      ],
+      ans: 0,
+      exp: "Takin gargajiya yana rike ruwa a kasar noma ta Arewa."
+    },
+    {
+      q: "Me ya sa bai kamata a zubar da tsoffin batiran mota ko inverter a kwata ko kasa ba?",
+      opts: [
+        "Suna dauke da gubar dalma da acid masu gurbata ruwan rijiyoyi",
+        "Suna kama wuta a lokacin sanyi",
+        "Suna jawo gara"
+      ],
+      ans: 0,
+      exp: "Dalma da acid suna shiga ruwan karkashin kasa; dole a kai su wurin sarrafa batir."
+    },
+    {
+      q: "Wace rawa masu tattara shara (Mai Bola) ke takawa a tsarin doti-doti?",
+      opts: [
+        "Ana maye gurbinsu da na'urori",
+        "Ana ba su kayan kariya (PPE), sikelin gaskiya, da tabbataccen farashin saye",
+        "Suna tattara kwalaben gilashi kawai"
+      ],
+      ans: 1,
+      exp: "Hada kai da Mai Bola yana kara yawan kayan da ake tattarawa da inganta rayuwarsu."
+    },
+    {
+      q: "Wane irin shiri ne ke samun mafi tsadar farashi a sikelin doti-doti?",
+      opts: [
+        "Cakuda ragowar abinci da kwalabe",
+        "Ware kowane nau'in roba daban, a bushe kuma ba yashi",
+        "Kona ledar pure-water wuri guda"
+      ],
+      ans: 1,
+      exp: "Tsaftataccen kaya busasshe yana samun mafi girman farashi."
+    }
+  ];
+
+  // =========================================================
+  // 2. STATE & ROUTING
+  // =========================================================
+  let cart = JSON.parse(localStorage.getItem('doti_cart') || '[]');
+  let dispatches = JSON.parse(localStorage.getItem('doti_dispatches') || '[]');
+  let activeGalleryCat = 'all';
+  let quizIndex = 0;
+  let quizScore = 0;
+  let quizAnswered = false;
+  let quizStudentName = '';
+
+  function navigateTo(route) {
+    document.querySelectorAll('.page-view').forEach(p => p.classList.remove('active'));
+    const target = document.getElementById('page-' + route) || document.getElementById('page-home');
+    target.classList.add('active');
+
+    document.querySelectorAll('#mainNav button').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.route === route);
+    });
+
+    document.getElementById('mainNav').classList.remove('open');
+    window.location.hash = route;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function toggleMobileMenu() {
+    document.getElementById('mainNav').classList.toggle('open');
+  }
+
+  function setSpotlight(idx) {
+    const s = SPOTLIGHTS[idx];
+    document.getElementById('spotlightEyebrow').textContent = s.eyebrow;
+    document.getElementById('spotlightTitle').innerHTML = s.title;
+    document.getElementById('spotlightDesc').textContent = s.desc;
+    document.getElementById('spotlightBg').style.backgroundImage = `url('${s.bg}')`;
+    document.querySelectorAll('.rail-card').forEach((c, i) => c.classList.toggle('selected', i === idx));
+  }
+
+  // =========================================================
+  // 3. NORTHERN CITIES & BEFORE/AFTER SLIDER
+  // =========================================================
+  function initCities() {
+    const tabs = document.getElementById('cityTabs');
+    tabs.innerHTML = NORTHERN_CITIES.map((c, idx) =>
+      `<button class="city-tab ${idx === 0 ? 'active' : ''}" onclick="selectCity(${idx}, this)">${c.name}</button>`
+    ).join('');
+    selectCity(0);
+  }
+
+  function selectCity(idx, btnEl) {
+    document.querySelectorAll('#cityTabs .city-tab').forEach((b, i) => b.classList.toggle('active', i === idx));
+    document.querySelectorAll('.map-pin').forEach((p, i) => p.classList.toggle('active', i === idx));
+    const c = NORTHERN_CITIES[idx];
+    document.getElementById('cityDetailPanel').innerHTML = `
+      <div class="card" style="background:var(--bg-alabaster);border:1.5px solid var(--earth);">
+        <span class="pill-badge">${c.zone}</span>
+        <h3 style="font-size:1.55rem;color:var(--earth);margin:0.5rem 0;">${c.name} Waste &amp; Drainage Profile</h3>
+        <p style="font-size:0.93rem;color:var(--text-main);"><strong>${currentLang === 'ha' ? 'Matsalar Kasa:' : 'Ground Reality:'}</strong> ${c.challenge}</p>
+        <div style="margin-top:0.85rem;padding:0.85rem;background:#fff;border-radius:var(--radius-sm);border:1px solid var(--border-subtle);">
+          <small style="font-weight:800;text-transform:uppercase;color:var(--lemon-deep);">${currentLang === 'ha' ? 'Manyan Kayan da Ake Tattarawa' : 'Priority Recoverable Streams'}</small>
+          <p style="font-size:0.86rem;color:var(--earth);margin-top:0.2rem;">${c.primaryStreams}</p>
+        </div>
+      </div>
+      <div class="card" style="background:var(--earth);color:#fff;">
+        <span class="kicker">${currentLang === 'ha' ? 'Tsarin Aikin doti-doti' : 'doti-doti Deployment Blueprint'}</span>
+        <h3 style="font-size:1.38rem;margin-bottom:0.55rem;">${currentLang === 'ha' ? 'Yadda Muke Aiki a ' + c.name : 'How We Operate in ' + c.name}</h3>
+        <p style="font-size:0.92rem;color:rgba(255,255,255,0.85);margin-bottom:1.1rem;">${c.solution}</p>
+        <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+          <button class="btn btn-lemon" onclick="navigateTo('pickup')">${currentLang === 'ha' ? 'Kira Mota a ' + c.name : 'Book ' + c.name + ' Pickup'}</button>
+          <button class="btn btn-outline" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.35);" onclick="navigateTo('prices')">${currentLang === 'ha' ? 'Duba Farashin Kaya' : 'Check Material Rates'}</button>
+        </div>
+      </div>
+    `;
+  }
+
+  function updateBASlider(val) {
+    document.getElementById('baBeforeLayer').style.width = val + '%';
+    document.getElementById('baHandle').style.left = val + '%';
+  }
+
+  // =========================================================
+  // 4. SCRAP CALCULATOR & RATES TABLE
+  // =========================================================
+  function initRates() {
+    const sel = document.getElementById('calcMaterial');
+    sel.innerHTML = SCRAP_GRADES.map((g, i) =>
+      `<option value="${i}">${g.code} — ${g.name} (₦${g.rate.toLocaleString()}/kg)</option>`
+    ).join('');
+    filterRatesTable();
+    recalcPayout();
+  }
+
+  function filterRatesTable() {
+    const q = (document.getElementById('rateSearchInput')?.value || '').toLowerCase();
+    const tbody = document.getElementById('ratesTableBody');
+    const rows = SCRAP_GRADES.filter(g => !q || g.code.toLowerCase().includes(q) || g.name.toLowerCase().includes(q));
+    tbody.innerHTML = rows.map(g => `
+      <tr>
+        <td class="mono" style="font-weight:700;color:var(--lemon-deep);">${g.code}</td>
+        <td><strong>${g.name}</strong></td>
+        <td class="mono" style="font-weight:700;">₦${g.rate.toLocaleString()}</td>
+        <td class="mono">₦${(g.rate * 1000).toLocaleString()}</td>
+      </tr>
+    `).join('');
+  }
+
+  function recalcPayout() {
+    const idx = parseInt(document.getElementById('calcMaterial').value || 0, 10);
+    const weight = Math.max(0, parseFloat(document.getElementById('calcWeight').value || 0));
+    const qualMult = parseFloat(document.getElementById('calcQuality').value || 1);
+    const logistics = document.getElementById('calcLogistics').value;
+    const channel = document.getElementById('calcChannel').value;
+
+    const grade = SCRAP_GRADES[idx];
+    let unitRate = grade.rate * qualMult;
+    if (logistics === 'pickup') unitRate = Math.max(10, unitRate - 15);
+    if (channel === 'ecocredit') unitRate *= 1.05;
+
+    const total = Math.round(unitRate * weight);
+    document.getElementById('calcEffectiveRate').textContent = `Effective: ₦${Math.round(unitRate).toLocaleString()} / kg`;
+    document.getElementById('calcTotalNaira').textContent = `₦${total.toLocaleString()}`;
+    document.getElementById('calcBreakdownText').textContent =
+      `${weight.toLocaleString()} kg of ${grade.name} • ${logistics === 'dropoff' ? 'Hub Drop-off' : 'Zone Pickup'} • ${channel === 'ecocredit' ? '+5% Eco-Store Credit' : 'Cash / Transfer'}`;
+
+    return { grade, weight, unitRate: Math.round(unitRate), total, logistics, channel };
+  }
+
+  function lockLotIntoPickup() {
+    const res = recalcPayout();
+    document.getElementById('pkWeight').value = Math.max(15, res.weight);
+    document.getElementById('pkMaterials').value = `${res.grade.code}: ${res.grade.name} (Est. ₦${res.total.toLocaleString()})`;
+    showToast(`Lot locked (${res.weight} kg ${res.grade.code}) into Pickup Dispatch.`);
+    navigateTo('pickup');
+  }
+
+  function openVoucherModal() {
+    const res = recalcPayout();
+    const ref = 'DD-WB-' + Math.floor(100000 + Math.random() * 900000);
+    const dateStr = new Date().toLocaleDateString('en-NG', { dateStyle: 'medium' });
+
+    document.getElementById('modalBody').innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <span class="pill-badge">Weighbridge Estimate Slip</span>
+        <button class="btn btn-outline" style="padding:0.35rem 0.85rem;" onclick="closeModal()">Close</button>
+      </div>
+      <div style="border:2px dashed var(--earth);border-radius:var(--radius-md);padding:1.5rem;background:var(--bg-alabaster);">
+        <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border-subtle);padding-bottom:0.85rem;">
+          <strong style="font-size:1.35rem;color:var(--earth);">doti-doti</strong>
+          <span class="mono" style="font-weight:700;color:var(--lemon-deep);">${ref}</span>
+        </div>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin:0.75rem 0;">Issued: ${dateStr} • Valid for 72 hours at any doti-doti Northern Hub</p>
+        <div style="display:grid;gap:0.45rem;font-size:0.92rem;margin:1rem 0;">
+          <div><strong>Material:</strong> ${res.grade.code} — ${res.grade.name}</div>
+          <div><strong>Declared Weight:</strong> ${res.weight.toLocaleString()} kg</div>
+          <div><strong>Effective Rate:</strong> ₦${res.unitRate.toLocaleString()} / kg</div>
+          <div><strong>Logistics &amp; Payout:</strong> ${res.logistics.toUpperCase()} / ${res.channel.toUpperCase()}</div>
+        </div>
+        <div style="background:var(--earth);color:var(--lemon);padding:1rem;border-radius:var(--radius-sm);font-size:1.35rem;font-weight:800;" class="mono">
+          ESTIMATED PAYOUT: ₦${res.total.toLocaleString()}
+        </div>
+      </div>
+      <div class="no-print" style="display:flex;gap:0.65rem;margin-top:1.25rem;flex-wrap:wrap;">
+        <button class="btn btn-lemon" onclick="window.print()">Print / Save PDF Slip</button>
+        <a class="btn btn-whatsapp" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(`doti-doti Weighbridge Estimate (${ref})\nMaterial: ${res.grade.code} - ${res.grade.name}\nWeight: ${res.weight} kg\nRate: ₦${res.unitRate}/kg\nEstimated Payout: ₦${res.total.toLocaleString()}`)}">Share via WhatsApp</a>
+        <button class="btn btn-earth" onclick="closeModal(); lockLotIntoPickup();">Lock Lot &amp; Schedule Pickup</button>
+      </div>
+    `;
+    document.getElementById('universalModal').classList.add('open');
+  }
+
+  // =========================================================
+  // 5. ECO-STORE (WITH BULK TIERS), CART & CORPORATE 2026 EPR
+  // =========================================================
+  function switchRevTab(tab) {
+    ['store', 'epr', 'b2b'].forEach(t => {
+      document.getElementById('revPanel-' + t).style.display = (t === tab) ? (t === 'store' ? 'grid' : 'block') : 'none';
+      document.getElementById('revTab-' + t).classList.toggle('active', t === tab);
+    });
+  }
+
+  function initStore() {
+    const grid = document.getElementById('revPanel-store');
+    grid.innerHTML = ECO_PRODUCTS.map(p => `
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;padding:0;overflow:hidden;">
+        <div>
+          <div style="height:185px;background:url('${p.img}') center/cover no-repeat;"></div>
+          <div style="padding:1.4rem;">
+            <span class="mono" style="font-size:0.76rem;color:var(--lemon-deep);font-weight:700;">${p.unit}</span>
+            <h3 style="font-size:1.12rem;color:var(--earth);margin:0.35rem 0 0.5rem;">${p.name}</h3>
+            <p style="font-size:0.86rem;color:var(--text-muted);">${p.desc}</p>
+            <div style="margin-top:0.65rem;font-size:0.75rem;color:var(--earth-soft);">
+              Bulk tiers: <strong>7% off</strong> (10–24 units) • <strong>12% off</strong> (25+ units)
+            </div>
+          </div>
+        </div>
+        <div style="padding:1.1rem 1.4rem;border-top:1px solid var(--border-subtle);background:var(--bg-alabaster);display:flex;align-items:center;justify-content:space-between;gap:0.75rem;">
+          <strong class="mono" style="font-size:1.1rem;color:var(--earth);">₦${p.price.toLocaleString()}</strong>
+          <button class="btn btn-lemon" style="padding:0.5rem 1rem;" onclick="addToCart('${p.id}')">+ Add to Order</button>
+        </div>
+      </div>
+    `).join('');
+    renderCart();
+    recalcEPR();
+  }
+
+  function addToCart(prodId) {
+    const item = ECO_PRODUCTS.find(p => p.id === prodId);
+    const existing = cart.find(c => c.id === prodId);
+    if (existing) existing.qty += 1;
+    else cart.push({ ...item, qty: 1 });
+    saveCart();
+    toggleCart(true);
+  }
+
+  function updateCartQty(prodId, delta) {
+    const idx = cart.findIndex(c => c.id === prodId);
+    if (idx === -1) return;
+    cart[idx].qty += delta;
+    if (cart[idx].qty <= 0) cart.splice(idx, 1);
+    saveCart();
+  }
+
+  function saveCart() {
+    localStorage.setItem('doti_cart', JSON.stringify(cart));
+    renderCart();
+  }
+
+  function getCartTotals() {
+    const count = cart.reduce((acc, i) => acc + i.qty, 0);
+    const rawSubtotal = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
+    let discountRate = 0;
+    if (count >= 25) discountRate = 0.12;
+    else if (count >= 10) discountRate = 0.07;
+    const netTotal = Math.round(rawSubtotal * (1 - discountRate));
+    return { count, rawSubtotal, discountRate, netTotal };
+  }
+
+  function renderCart() {
+    const { count, discountRate, netTotal } = getCartTotals();
+    document.getElementById('cartCount').textContent = count;
+    document.getElementById('cartTotal').textContent = '₦' + netTotal.toLocaleString();
+
+    const badge = document.getElementById('cartDiscountBadge');
+    if (discountRate > 0) {
+      badge.style.display = 'inline-block';
+      badge.textContent = `Volume Project Discount Applied: ${Math.round(discountRate * 100)}% Off (${count} units)`;
+    } else {
+      badge.style.display = 'none';
+    }
+
+    const list = document.getElementById('cartItemsList');
+    if (cart.length === 0) {
+      list.innerHTML = `<p style="color:var(--text-muted);font-size:0.9rem;">Your Eco-Store order cart is empty. Add recycled pavers, drainage slabs, fencing posts, or Doti-Compost to build a pro-forma invoice.</p>`;
+      return;
+    }
+
+    list.innerHTML = cart.map(c => `
+      <div style="border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:0.85rem;background:var(--bg-alabaster);">
+        <div style="display:flex;justify-content:space-between;gap:0.5rem;">
+          <strong style="font-size:0.9rem;color:var(--earth);">${c.name}</strong>
+          <span class="mono" style="font-weight:700;">₦${(c.price * c.qty).toLocaleString()}</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:0.6rem;margin-top:0.55rem;">
+          <button class="btn btn-outline" style="padding:0.2rem 0.65rem;" onclick="updateCartQty('${c.id}', -1)">-</button>
+          <span class="mono" style="font-weight:700;">${c.qty}</span>
+          <button class="btn btn-outline" style="padding:0.2rem 0.65rem;" onclick="updateCartQty('${c.id}', 1)">+</button>
+          <small style="color:var(--text-muted);margin-left:auto;">₦${c.price.toLocaleString()} each</small>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function toggleCart(open) {
+    document.getElementById('cartDrawer').classList.toggle('open', open);
+  }
+
+  function checkoutProForma() {
+    if (cart.length === 0) {
+      showToast('Please add at least one Eco-Store product to your cart first.');
+      return;
+    }
+    const buyer = document.getElementById('orderBuyer').value || 'Prospective Buyer';
+    const { discountRate, netTotal } = getCartTotals();
+    const lines = cart.map(c => `- ${c.name} x${c.qty} = ₦${(c.price * c.qty).toLocaleString()}`).join('%0D%0A');
+    const discNote = discountRate > 0 ? `%0D%0ABulk Discount (${Math.round(discountRate * 100)}%): Applied` : '';
+    const body = `Hello doti-doti Operations,%0D%0A%0D%0APlease issue a Pro-Forma Invoice for:%0D%0ABuyer / Site: ${encodeURIComponent(buyer)}%0D%0A%0D%0AItems:%0D%0A${lines}${discNote}%0D%0A%0D%0AEstimated Net Total: ₦${netTotal.toLocaleString()}`;
+    showToast('Opening email client with your Pro-Forma Invoice...');
+    window.location.href = `mailto:hephzibahvictor29@gmail.com?subject=${encodeURIComponent('doti-doti Eco-Store Pro-Forma Request — ' + buyer)}&body=${body}`;
+  }
+
+  function checkoutProFormaWhatsApp() {
+    if (cart.length === 0) {
+      showToast('Please add at least one Eco-Store product to your cart first.');
+      return;
+    }
+    const buyer = document.getElementById('orderBuyer').value || 'Prospective Buyer';
+    const { discountRate, netTotal } = getCartTotals();
+    const lines = cart.map(c => `• ${c.name} x${c.qty} = ₦${(c.price * c.qty).toLocaleString()}`).join('\n');
+    const discNote = discountRate > 0 ? `\nBulk Discount (${Math.round(discountRate * 100)}%): Applied` : '';
+    const text = `Hello doti-doti Operations, please issue a Pro-Forma Invoice:\nBuyer / Site: ${buyer}\n\n${lines}${discNote}\nEstimated Net Total: ₦${netTotal.toLocaleString()}`;
+    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  }
+
+  function shareEPRWhatsApp() {
+    const company = document.getElementById('eprCompany').value || 'Corporate Producer';
+    const tonnes = document.getElementById('eprTonnes').value;
+    const corridors = document.getElementById('eprCorridors').value;
+    const cost = document.getElementById('eprMonthlyCost').textContent;
+    const text = `doti-doti 2026 Corporate EPR Proposal Request\nCompany: ${company}\nMonthly Target: ${tonnes} tonnes\nCorridors: ${corridors}\nEstimated Retainer: ${cost}`;
+    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  }
+
+  // =========================================================
+  // 5B. 2026 NESREA & PLASTIC WASTE CONTROL COMPLIANCE CHECKER
+  // =========================================================
+  function recalcNESREA() {
+    const typeEl = document.getElementById('nesreaEntityType');
+    if (!typeEl) return;
+    const entity = typeEl.value;
+    const c1 = document.getElementById('chkProReg').checked;
+    const c2 = document.getElementById('chkRpet30').checked;
+    const c3 = document.getElementById('chkPerimeter10m').checked;
+    const c4 = document.getElementById('chkEffluent').checked;
+
+    const score = [c1, c2, c3, c4].filter(Boolean).length * 25;
+    document.getElementById('nesreaScoreVal').textContent = score + '%';
+
+    const gaps = [];
+    if (!c1) gaps.push('• Register with an accredited PRO / NESREA EPR portal and assign monthly Northern recovery tonnage.');
+    if (!c2) gaps.push(entity === 'producer'
+      ? '• Transition beverage/water bottles toward the 2026 30% rPET recycled content threshold or secure verified plastic offset manifests.'
+      : '• Procure recycled-content eco-pavers, bins, or packaging to document circular procurement compliance.');
+    if (!c3) gaps.push('• Deploy 3-stream color-coded bins and enforce daily litter & sachet clearance across your 10-meter perimeter and adjacent storm drains.');
+    if (!c4) gaps.push('• Establish calibrated weighbridge batch logs (and closed-loop wash-water settling tanks if washing plastics).');
+
+    const box = document.getElementById('nesreaGapSummary');
+    if (gaps.length === 0) {
+      box.innerHTML = `<div style="color:var(--lemon-dark);font-weight:700;">100% Ready! All 4 core 2026 Plastic Waste Control benchmarks are checked. Generate your official audit dossier below.</div>`;
+    } else {
+      box.innerHTML = `<div style="font-weight:700;color:#991B1B;">Recommended Actions to Reach 100% Compliance:</div>` +
+        gaps.map(g => `<div>${g}</div>`).join('');
+    }
+  }
+
+  function exportNESREAPlan(channel) {
+    const entityText = document.getElementById('nesreaEntityType').selectedOptions[0].text;
+    const score = document.getElementById('nesreaScoreVal').textContent;
+    const summary = document.getElementById('nesreaGapSummary').innerText;
+    const payload = `doti-doti 2026 NESREA Compliance Readiness Report\nCategory: ${entityText}\nReadiness Score: ${score}\n\n${summary}`;
+    if (channel === 'whatsapp') {
+      window.open(`https://wa.me/?text=${encodeURIComponent(payload)}`, '_blank', 'noopener');
+    } else {
+      sendInquiryEmail('2026 NESREA Compliance Action Plan (' + score + ')', payload);
+    }
+  }
+
+  function submitEPRProposal() {
+    const company = document.getElementById('eprCompany').value || 'Corporate Producer';
+    const tonnes = document.getElementById('eprTonnes').value;
+    const corridors = document.getElementById('eprCorridors').value;
+    const cost = document.getElementById('eprMonthlyCost').textContent;
+    sendInquiryEmail(
+      `2026 Corporate EPR Proposal — ${company}`,
+      `Company: ${company}\nMonthly Recovery Target: ${tonnes} tonnes\nCorridors: ${corridors}\nEstimated Retainer: ${cost}`
+    );
+  }
+
+  function sendInquiryEmail(subject, details) {
+    showToast('Preparing inquiry email to hephzibahvictor29@gmail.com...');
+    window.location.href = `mailto:hephzibahvictor29@gmail.com?subject=${encodeURIComponent('doti-doti: ' + subject)}&body=${encodeURIComponent(details)}`;
+  }
+
+  // =========================================================
+  // 6. MICRO-HUB FRANCHISE & MARGIN SIMULATOR
+  // =========================================================
+  function recalcHubROI() {
+    const dailyKg = parseFloat(document.getElementById('hubDailyKg').value || 650);
+    const spread = parseFloat(document.getElementById('hubSpread').value || 85);
+    const shrinkage = parseFloat(document.getElementById('hubShrinkage').value || 4) / 100;
+    const staff = parseFloat(document.getElementById('hubStaffCost').value || 240000);
+    const ops = parseFloat(document.getElementById('hubLogisticsCost').value || 180000);
+
+    document.getElementById('hubDailyKgVal').textContent = `${dailyKg.toLocaleString()} kg / day`;
+    const netMonthlyKg = dailyKg * 26 * (1 - shrinkage);
+    const grossMargin = netMonthlyKg * spread;
+    const netSurplus = Math.round(grossMargin - staff - ops);
+
+    document.getElementById('hubMonthlyTonnes').textContent = `${(netMonthlyKg / 1000).toFixed(2)} t`;
+    document.getElementById('hubNetProfit').textContent = `${netSurplus >= 0 ? '₦' + netSurplus.toLocaleString() : '-₦' + Math.abs(netSurplus).toLocaleString()}`;
+  }
+
+  // =========================================================
+  // 7. FIELD GALLERY & LIGHTBOX
+  // =========================================================
+  function filterGallery(cat, btn) {
+    activeGalleryCat = cat;
+    document.querySelectorAll('#galleryFilters .city-tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderGallery();
+  }
+
+  function renderGallery() {
+    const q = (document.getElementById('gallerySearch').value || '').toLowerCase();
+    const filtered = GALLERY_ITEMS.filter(item => {
+      const catMatch = activeGalleryCat === 'all' || item.cat === activeGalleryCat;
+      const textMatch = !q || item.title.toLowerCase().includes(q) || item.caption.toLowerCase().includes(q) || item.location.toLowerCase().includes(q);
+      return catMatch && textMatch;
+    });
+
+    document.getElementById('galleryGrid').innerHTML = filtered.map(item => `
+      <div class="card" style="padding:0;overflow:hidden;cursor:pointer;" onclick="openLightbox(${GALLERY_ITEMS.indexOf(item)})">
+        <div style="height:210px;background:url('${item.img}') center/cover no-repeat;position:relative;">
+          <span class="rail-tag">${item.location}</span>
+        </div>
+        <div style="padding:1.3rem;">
+          <h3 style="font-size:1.05rem;color:var(--earth);margin-bottom:0.4rem;">${item.title}</h3>
+          <p style="font-size:0.86rem;color:var(--text-muted);">${item.caption}</p>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function openLightbox(idx) {
+    const item = GALLERY_ITEMS[idx];
+    document.getElementById('modalBody').innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <span class="pill-badge">${item.location}</span>
+        <button class="btn btn-outline" style="padding:0.35rem 0.85rem;" onclick="closeModal()">Close</button>
+      </div>
+      <img src="${item.img}" alt="${item.title}" style="width:100%;max-height:360px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:1rem;">
+      <h3 style="font-size:1.3rem;color:var(--earth);margin-bottom:0.4rem;">${item.title}</h3>
+      <p style="color:var(--text-muted);font-size:0.95rem;">${item.caption}</p>
+    `;
+    document.getElementById('universalModal').classList.add('open');
+  }
+
+  // =========================================================
+  // 7B. PRINT-READY A4 HAUSA / ENGLISH BIN SIGNAGE GENERATOR
+  // =========================================================
+  function openPosterGeneratorModal() {
+    document.getElementById('modalBody').innerHTML = `
+      <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <span class="pill-badge">A4 Print-Ready Facility Signage</span>
+        <button class="btn btn-outline" style="padding:0.35rem 0.85rem;" onclick="closeModal()">Close</button>
+      </div>
+      <div class="no-print form-group">
+        <label for="posterFacilityInput">Customize School / Market / Estate Name on Poster</label>
+        <input type="text" id="posterFacilityInput" value="Sabon Gari & Unguwanni Segregation Point" oninput="document.getElementById('posterFacilityTitle').textContent = this.value || 'doti-doti Segregation Point'">
+      </div>
+      <div style="border:3px solid var(--earth);border-radius:18px;padding:1.4rem;background:#FFFFFF;">
+        <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--earth);padding-bottom:0.75rem;margin-bottom:1rem;">
+          <div>
+            <strong style="font-size:1.45rem;color:var(--earth);letter-spacing:-0.03em;">doti-doti</strong>
+            <div id="posterFacilityTitle" style="font-size:0.82rem;font-weight:700;color:var(--lemon-deep);">Sabon Gari &amp; Unguwanni Segregation Point</div>
+          </div>
+          <div style="text-align:right;font-size:0.78rem;font-weight:800;color:var(--earth);">
+            WARE SHARARKA • SORT YOUR WASTE<br>
+            <span style="color:var(--lemon-deep);">Hana Ambaliyar Kwata • Keep Drains Clear</span>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.85rem;">
+          <div style="border:2px solid #0284C7;border-radius:12px;padding:0.85rem;background:#F0F9FF;">
+            <strong style="color:#0369A1;font-size:0.95rem;">1. ROBOBI / PET &amp; HDPE BOTTLES</strong>
+            <p style="font-size:0.78rem;color:#1E293B;margin-top:0.25rem;">Kwalaben ruwa da lemo, jarkoki (Empty &amp; dry bottles/jerrycans). Remove labels if possible.</p>
+          </div>
+          <div style="border:2px solid #65A30D;border-radius:12px;padding:0.85rem;background:#F7FEE7;">
+            <strong style="color:#3F6212;font-size:0.95rem;">2. LEDAR PURE-WATER / SACHETS</strong>
+            <p style="font-size:0.78rem;color:#1E293B;margin-top:0.25rem;">Ledar pure-water da leda mai tsafta (Shake out water &amp; sand. Keep dry—do not dump in kwata!).</p>
+          </div>
+          <div style="border:2px solid #B45309;border-radius:12px;padding:0.85rem;background:#FFFBEB;">
+            <strong style="color:#92400E;font-size:0.95rem;">3. TAKARDA DA KARFE / PAPER &amp; METAL</strong>
+            <p style="font-size:0.78rem;color:#1E293B;margin-top:0.25rem;">Kwali, takardu, gwangwanin lemo da karfe (Dry cartons, aluminum cans &amp; clean scrap metal).</p>
+          </div>
+          <div style="border:2px solid #231912;border-radius:12px;padding:0.85rem;background:#F4EFEA;">
+            <strong style="color:#231912;font-size:0.95rem;">4. SHARAR ABINCI / ORGANICS</strong>
+            <p style="font-size:0.78rem;color:#1E293B;margin-top:0.25rem;">Bawon kayan marmari da ragowar abinci (Fruit/veg peels for Doti-Compost soil recovery).</p>
+          </div>
+        </div>
+
+        <div style="margin-top:0.95rem;background:var(--earth);color:#fff;padding:0.75rem 1rem;border-radius:10px;display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;">
+          <span><strong>Pickup &amp; Hub Desk:</strong> hephzibahvictor29@gmail.com</span>
+          <span style="color:var(--lemon);font-weight:700;">Kano • Kaduna • Abuja • Sokoto • Zaria • Bauchi • Maiduguri • Yola</span>
+        </div>
+      </div>
+      <div class="no-print" style="margin-top:1.1rem;display:flex;gap:0.75rem;">
+        <button class="btn btn-lemon" style="flex:1;" onclick="window.print()">Print / Save A4 Poster PDF</button>
+      </div>
+    `;
+    document.getElementById('universalModal').classList.add('open');
+  }
+
+  // =========================================================
+  // 9. PERSISTENT PICKUP DISPATCH & WARD HUB DIRECTORY
+  // =========================================================
+  function submitPickup(e) {
+    e.preventDefault();
+    const ticket = {
+      id: 'DD-PK-' + Math.floor(10000 + Math.random() * 90000),
+      name: document.getElementById('pkName').value,
+      phone: document.getElementById('pkPhone').value,
+      city: document.getElementById('pkCity').value,
+      weight: document.getElementById('pkWeight').value,
+      materials: document.getElementById('pkMaterials').value,
+      address: document.getElementById('pkAddress').value,
+      created: new Date().toLocaleString('en-NG')
+    };
+
+    dispatches.unshift(ticket);
+    localStorage.setItem('doti_dispatches', JSON.stringify(dispatches));
+    renderDispatches();
+    showToast(`Dispatch ${ticket.id} saved! Opening email brief...`);
+
+    const body = `Dispatch ID: ${ticket.id}%0D%0AContact: ${encodeURIComponent(ticket.name)} (${encodeURIComponent(ticket.phone)})%0D%0ACity: ${encodeURIComponent(ticket.city)}%0D%0AWeight: ${ticket.weight} kg%0D%0AMaterials: ${encodeURIComponent(ticket.materials)}%0D%0AAddress: ${encodeURIComponent(ticket.address)}`;
+    window.location.href = `mailto:hephzibahvictor29@gmail.com?subject=${encodeURIComponent('doti-doti Pickup Dispatch ' + ticket.id)}&body=${body}`;
+  }
+
+  function sendPickupWhatsApp() {
+    const name = document.getElementById('pkName').value || 'Collector / Client';
+    const phone = document.getElementById('pkPhone').value || '';
+    const city = document.getElementById('pkCity').value;
+    const weight = document.getElementById('pkWeight').value;
+    const materials = document.getElementById('pkMaterials').value;
+    const address = document.getElementById('pkAddress').value || 'Ward landmark pending';
+    const text = `doti-doti Pickup Dispatch Request\nName: ${name} (${phone})\nCity: ${city}\nEst. Weight: ${weight} kg\nMaterials: ${materials}\nLandmark: ${address}`;
+    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  }
+
+  function exportDispatchesCSV() {
+    if (!dispatches.length) {
+      showToast('No dispatch tickets saved yet to export.');
+      return;
+    }
+    const headers = ['Dispatch_ID', 'Name', 'Phone', 'City', 'Weight_kg', 'Materials', 'Address', 'Created_At'];
+    const csvRows = [headers.join(',')].concat(
+      dispatches.map(d => [d.id, d.name, d.phone, d.city, d.weight, d.materials, d.address, d.created]
+        .map(v => `"${String(v || '').replace(/"/g, '""')}"`).join(','))
+    );
+    const blob = new Blob([csvRows.join('\n')], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `doti-doti-dispatches-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+    URL.revokeObjectURL(url);
+    showToast('Exported dispatch tickets to CSV.');
+  }
+
+  function renderDispatches() {
+    const el = document.getElementById('dispatchHistoryList');
+    if (!dispatches.length) {
+      el.innerHTML = `<p style="font-size:0.84rem;color:var(--text-muted);">No pickups booked on this device yet.</p>`;
+      return;
+    }
+    el.innerHTML = dispatches.slice(0, 5).map(d => `
+      <div style="padding:0.75rem 0.9rem;border-radius:var(--radius-sm);background:var(--bg-alabaster);border:1px solid var(--border-subtle);font-size:0.84rem;">
+        <div style="display:flex;justify-content:space-between;">
+          <strong class="mono" style="color:var(--lemon-deep);">${d.id}</strong>
+          <span class="pill-badge">Queued for Dispatch</span>
+        </div>
+        <div style="margin-top:0.25rem;color:var(--earth);"><strong>${d.city}</strong> • ${d.weight} kg (${d.materials})</div>
+        <div style="color:var(--text-muted);font-size:0.78rem;">${d.created}</div>
+      </div>
+    `).join('');
+  }
+
+  function renderHubDirectory() {
+    const filter = document.getElementById('hubCityFilter').value;
+    const rows = WARD_HUB_DIRECTORY.filter(h => filter === 'all' || h.city === filter);
+    document.getElementById('hubDirectoryBody').innerHTML = rows.map(h => `
+      <tr>
+        <td><strong>${h.city}</strong></td>
+        <td>${h.hub}</td>
+        <td class="mono" style="font-size:0.82rem;">${h.schedule}</td>
+        <td style="font-size:0.85rem;color:var(--text-muted);">${h.streams}</td>
+      </tr>
+    `).join('');
+  }
+
+  function closeModal() {
+    document.getElementById('universalModal').classList.remove('open');
+  }
+
+  // =========================================================
+  // BOOTSTRAP
+  // =========================================================
+  window.addEventListener('DOMContentLoaded', () => {
+    initCities();
+    initRates();
+    initStore();
+    recalcNESREA();
+    recalcHubROI();
+    renderGallery();
+    renderQuiz();
+    renderDispatches();
+    renderHubDirectory();
+    setLanguage(currentLang);
+
+    const initialHash = window.location.hash.replace('#', '');
+    if (initialHash && document.getElementById('page-' + initialHash)) {
+      navigateTo(initialHash);
+    }
+  });
+</script>
+</body>
+</html>
